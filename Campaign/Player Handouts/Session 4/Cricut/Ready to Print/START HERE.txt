@@ -1,0 +1,17 @@
+SESSION 4 CARDS: PRINT AND CUT
+
+PRINT - Session 4 Cards - Duplex.pdf
+Print all 8 pages on 4 sheets of Letter cardstock: Actual Size / 100%, portrait, one page per side, duplex with flip on the long edge. For manual duplex, use the printer's manual two-sided procedure and long-edge orientation. Let the ink dry before cutting.
+
+CRICUT
+Reuse the unchanged Ponderer Print Then Cut project that produced PondererSession4WithBleed.pdf. Every front page uses that sheet's registration marks and four card positions. Skip printing in Design Space and cut each of the four already printed sheets, with fronts and sensor marks facing up, using the displayed mat orientation and the appropriate cardstock setting.
+
+Cricut - Four Card Layout.png is the matching upload if you need to recreate the project. Choose Flat Graphic / Print Then Cut, preserve transparency, and set the whole image to 132 x 182 mm (5.19685 x 7.16535 inches). Keep Letter, portrait, mirroring off, and the default placement used by the original Ponderer project. The PNG shows Ponderer's artwork because it supplies the same four cutting contours for every sheet. The full printable artwork is in the PDF.
+
+SHEETS
+1. Ponderer's four Telepath cards.
+2. Open Book, Familiar Fault, Steady Handoff, Working Acquaintance.
+3. Known Ground, two Overdrive Couplers, one Grounding Wrap.
+4. Three Grounding Wraps and a blank spare.
+
+Finished cards: 63 x 88 mm. The original framed backs, matching icons, SF2e traits, and action symbols are retained. Back backgrounds extend 3 mm beyond the card edges. Front positions and sensor marks have been checked digitally against the supplied Design Space export.

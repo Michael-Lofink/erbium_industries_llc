@@ -1,0 +1,286 @@
+{
+  "finished_card_mm": [
+    63,
+    88
+  ],
+  "cricut_upload_mm": [
+    132,
+    182
+  ],
+  "source": "User supplied PondererSession4WithBleed.pdf",
+  "cutting": "Reuse the unchanged Ponderer Print Then Cut project for every sheet.",
+  "records": [
+    {
+      "sheet": 1,
+      "side": "front",
+      "cards": [
+        {
+          "title": "Telepath Dedication",
+          "center_mm": [
+            53.87088342635135,
+            66.41236943256904
+          ]
+        },
+        {
+          "title": "Share Impression",
+          "center_mm": [
+            122.95542897994497,
+            66.41236943256904
+          ]
+        },
+        {
+          "title": "Telepath DC and Award",
+          "center_mm": [
+            53.87088342635135,
+            160.4519480257643
+          ]
+        },
+        {
+          "title": "Telepath Communication",
+          "center_mm": [
+            122.95542897994497,
+            160.4519480257643
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": 1,
+      "side": "back",
+      "cards": [
+        {
+          "title": "Telepath Dedication",
+          "center_mm": [
+            162.02911657364865,
+            66.41236943256904
+          ]
+        },
+        {
+          "title": "Share Impression",
+          "center_mm": [
+            92.94457102005504,
+            66.41236943256904
+          ]
+        },
+        {
+          "title": "Telepath DC and Award",
+          "center_mm": [
+            162.02911657364865,
+            160.4519480257643
+          ]
+        },
+        {
+          "title": "Telepath Communication",
+          "center_mm": [
+            92.94457102005504,
+            160.4519480257643
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": 2,
+      "side": "front",
+      "cards": [
+        {
+          "title": "Open Book",
+          "center_mm": [
+            53.87088342635135,
+            66.41236943256904
+          ]
+        },
+        {
+          "title": "Familiar Fault",
+          "center_mm": [
+            122.95542897994497,
+            66.41236943256904
+          ]
+        },
+        {
+          "title": "Steady Handoff",
+          "center_mm": [
+            53.87088342635135,
+            160.4519480257643
+          ]
+        },
+        {
+          "title": "Working Acquaintance",
+          "center_mm": [
+            122.95542897994497,
+            160.4519480257643
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": 2,
+      "side": "back",
+      "cards": [
+        {
+          "title": "Open Book",
+          "center_mm": [
+            162.02911657364865,
+            66.41236943256904
+          ]
+        },
+        {
+          "title": "Familiar Fault",
+          "center_mm": [
+            92.94457102005504,
+            66.41236943256904
+          ]
+        },
+        {
+          "title": "Steady Handoff",
+          "center_mm": [
+            162.02911657364865,
+            160.4519480257643
+          ]
+        },
+        {
+          "title": "Working Acquaintance",
+          "center_mm": [
+            92.94457102005504,
+            160.4519480257643
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": 3,
+      "side": "front",
+      "cards": [
+        {
+          "title": "Known Ground",
+          "center_mm": [
+            53.87088342635135,
+            66.41236943256904
+          ]
+        },
+        {
+          "title": "Overdrive Coupler",
+          "center_mm": [
+            122.95542897994497,
+            66.41236943256904
+          ]
+        },
+        {
+          "title": "Overdrive Coupler",
+          "center_mm": [
+            53.87088342635135,
+            160.4519480257643
+          ]
+        },
+        {
+          "title": "Grounding Wrap",
+          "center_mm": [
+            122.95542897994497,
+            160.4519480257643
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": 3,
+      "side": "back",
+      "cards": [
+        {
+          "title": "Known Ground",
+          "center_mm": [
+            162.02911657364865,
+            66.41236943256904
+          ]
+        },
+        {
+          "title": "Overdrive Coupler",
+          "center_mm": [
+            92.94457102005504,
+            66.41236943256904
+          ]
+        },
+        {
+          "title": "Overdrive Coupler",
+          "center_mm": [
+            162.02911657364865,
+            160.4519480257643
+          ]
+        },
+        {
+          "title": "Grounding Wrap",
+          "center_mm": [
+            92.94457102005504,
+            160.4519480257643
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": 4,
+      "side": "front",
+      "cards": [
+        {
+          "title": "Grounding Wrap",
+          "center_mm": [
+            53.87088342635135,
+            66.41236943256904
+          ]
+        },
+        {
+          "title": "Grounding Wrap",
+          "center_mm": [
+            122.95542897994497,
+            66.41236943256904
+          ]
+        },
+        {
+          "title": "Grounding Wrap",
+          "center_mm": [
+            53.87088342635135,
+            160.4519480257643
+          ]
+        },
+        {
+          "title": "Blank spare",
+          "center_mm": [
+            122.95542897994497,
+            160.4519480257643
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": 4,
+      "side": "back",
+      "cards": [
+        {
+          "title": "Grounding Wrap",
+          "center_mm": [
+            162.02911657364865,
+            66.41236943256904
+          ]
+        },
+        {
+          "title": "Grounding Wrap",
+          "center_mm": [
+            92.94457102005504,
+            66.41236943256904
+          ]
+        },
+        {
+          "title": "Grounding Wrap",
+          "center_mm": [
+            162.02911657364865,
+            160.4519480257643
+          ]
+        },
+        {
+          "title": "Blank spare",
+          "center_mm": [
+            92.94457102005504,
+            160.4519480257643
+          ]
+        }
+      ]
+    }
+  ]
+}

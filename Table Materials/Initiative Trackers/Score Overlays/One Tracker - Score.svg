@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="76.20mm" height="100.00mm" viewBox="0 0 300 393.7007874015748">
+<title>One Tracker - Score with alignment box</title>
+<desc>Size the whole overlay to 76.20 by 100.00 mm. Center it with the artwork, ungroup, and hide the magenta box. Set the black fold lines to Score and attach them to the artwork. Folds are 40 and 60 mm from each tracker's top.</desc>
+<g id="Alignment-Box-HIDE-BEFORE-MAKE" inkscape:label="Alignment Box - HIDE BEFORE MAKE"><rect x="0" y="0" width="300" height="393.7007874015748" fill="#ff00ff"/></g>
+<g id="Fold-Lines-SET-TO-SCORE" inkscape:label="Fold Lines - SET TO SCORE"><path d="M0 157.48031496062993H300M0 236.2204724409449H300" fill="none" stroke="#000000" stroke-width="0.1"/></g>
+</svg>

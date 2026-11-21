@@ -10,6 +10,7 @@ audience: gm
 | Material | Open |
 | --- | --- |
 | Quantum cave maps, table reference, pawns, and cut files | [[Table Materials/Quantum Cave/00 - Quantum Cave Materials\|Quantum Cave Materials]] |
+| Personalized initiative trackers, score overlays, and Cricut sheets | [[Table Materials/Initiative Trackers/Initiative Trackers\|Initiative Trackers]] |
 | Finished standalone PDFs | [[Table Materials/Exports/00 - Export Index\|Export Index]] |
 | OBS scene collections and media | [[Table Materials/OBS/00 - OBS Index\|OBS Index]] |
 | Character-specific cards and binder sources | [[Campaign/Party/00 - Party Index\|Party Index]] |

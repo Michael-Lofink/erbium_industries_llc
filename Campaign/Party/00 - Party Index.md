@@ -11,6 +11,7 @@ GM reference: includes private scenes and backstory material. Character cards, s
 
 ## Tarn - Maggie
 
+Tarn is a woman and uses she/her pronouns.
 
 ```dataview
 LIST

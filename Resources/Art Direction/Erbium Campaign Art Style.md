@@ -16,13 +16,19 @@ tags:
 
 ## Core Visual Direction
 
-**Rendering:** Stylized concept-art realism with clear silhouettes, believable materials, restrained saturation, and moderate surface detail.
+**Rendering:** Painted science-fiction illustration with clear silhouettes, broad color shapes, visible brushwork, and selective surface detail. Use warm task lighting and cool colored shadows to separate room features. Keep machinery and materials believable, with simplified shapes that remain readable on the player-facing screen.
+
+**Scene reference:** The GM selected [Czepeku’s sci-fi scenes](https://www.czepeku.com/scifi/scenes) as the visual reference on November 21, 2026. Use their illustrated treatment of rooms, color, and lighting when preparing OBS scene art.
+
+**Fresh-Breath:** [[Table Materials/OBS/Session 3/space-outpost 1.png|Established exterior]] shows angular modules with muted purple-red metal panels, recessed doors, and cyan strip lights among blue-lit rocky peaks beneath a dark sky. Carry this construction into interior scenes; exterior views follow the dark-side setting. The [[Table Materials/OBS/Session 3/Fresh-Breath Two-Level Habitat Atlas.png|habitat atlas]] governs room connections. Check the atlas before placing doors or exterior views. The clinic opens to the interior corridor and isolation; the central galley is enclosed. The lower air plant, power room and water room have separate corridor access. Current Session 4 interiors use the “Atlas” image versions linked in the OBS index.
 
 **World tone:** Industrial competence, institutional neglect, corporate optimism, labor exploitation, frontier isolation, and restrained cosmic unease.
 
 **Technology:** Advanced without appearing effortless. Machines require fuel, maintenance, replacement parts, operators, cables, seals, vents, and access panels.
 
 **Condition:** Worn but functional. Use chipped paint, dust, patched panels, grease near moving parts, faded labels, replacement components, and repairs made with available materials.
+
+**OutCry IV:** The vessel has no Erbium affiliation. Use weathered gray hull panels with faded ochre markings; omit Erbium branding and purple or magenta livery.
 
 ## Visual Pillars
 

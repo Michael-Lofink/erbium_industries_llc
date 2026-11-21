@@ -1,0 +1,289 @@
+{
+  "status": "Complete pack uses the supplied Ponderer registration geometry on all four sheets; original decorative backs restored.",
+  "duplex": "long-edge",
+  "back_bleed_mm": 3,
+  "fronts_unchanged": true,
+  "back_artwork_origin": "For a portrait page of width W and front image origin (x,y), place back artwork at (W-x-132-3, y-3) mm. Verify actual front size is 132 x 182 mm first.",
+  "sheets": [
+    {
+      "sheet": "01 - Ponderer Telepath",
+      "front_size_mm": [
+        132,
+        182
+      ],
+      "back_artwork_size_mm": [
+        138,
+        188
+      ],
+      "cards": [
+        {
+          "title": "Telepath Dedication",
+          "front_trim_mm": [
+            0,
+            0,
+            63,
+            88
+          ],
+          "back_trim_in_artwork_mm": [
+            72,
+            3,
+            63,
+            88
+          ]
+        },
+        {
+          "title": "Share Impression",
+          "front_trim_mm": [
+            69,
+            0,
+            63,
+            88
+          ],
+          "back_trim_in_artwork_mm": [
+            3,
+            3,
+            63,
+            88
+          ]
+        },
+        {
+          "title": "Telepath DC and Award",
+          "front_trim_mm": [
+            0,
+            94,
+            63,
+            88
+          ],
+          "back_trim_in_artwork_mm": [
+            72,
+            97,
+            63,
+            88
+          ]
+        },
+        {
+          "title": "Telepath Communication",
+          "front_trim_mm": [
+            69,
+            94,
+            63,
+            88
+          ],
+          "back_trim_in_artwork_mm": [
+            3,
+            97,
+            63,
+            88
+          ]
+        }
+      ],
+      "matched_print_pdf": "Print Files/Ponderer - Cricut Duplex.pdf",
+      "measured_alignment": "Print Files/Ponderer - Alignment.json"
+    },
+    {
+      "sheet": "02 - Reward Feats",
+      "front_size_mm": [
+        132,
+        182
+      ],
+      "back_artwork_size_mm": [
+        138,
+        188
+      ],
+      "cards": [
+        {
+          "title": "Open Book",
+          "front_trim_mm": [
+            0,
+            0,
+            63,
+            88
+          ],
+          "back_trim_in_artwork_mm": [
+            72,
+            3,
+            63,
+            88
+          ]
+        },
+        {
+          "title": "Familiar Fault",
+          "front_trim_mm": [
+            69,
+            0,
+            63,
+            88
+          ],
+          "back_trim_in_artwork_mm": [
+            3,
+            3,
+            63,
+            88
+          ]
+        },
+        {
+          "title": "Steady Handoff",
+          "front_trim_mm": [
+            0,
+            94,
+            63,
+            88
+          ],
+          "back_trim_in_artwork_mm": [
+            72,
+            97,
+            63,
+            88
+          ]
+        },
+        {
+          "title": "Working Acquaintance",
+          "front_trim_mm": [
+            69,
+            94,
+            63,
+            88
+          ],
+          "back_trim_in_artwork_mm": [
+            3,
+            97,
+            63,
+            88
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": "03 - Rewards and Couplers",
+      "front_size_mm": [
+        132,
+        182
+      ],
+      "back_artwork_size_mm": [
+        138,
+        188
+      ],
+      "cards": [
+        {
+          "title": "Known Ground",
+          "front_trim_mm": [
+            0,
+            0,
+            63,
+            88
+          ],
+          "back_trim_in_artwork_mm": [
+            72,
+            3,
+            63,
+            88
+          ]
+        },
+        {
+          "title": "Overdrive Coupler",
+          "front_trim_mm": [
+            69,
+            0,
+            63,
+            88
+          ],
+          "back_trim_in_artwork_mm": [
+            3,
+            3,
+            63,
+            88
+          ]
+        },
+        {
+          "title": "Overdrive Coupler",
+          "front_trim_mm": [
+            0,
+            94,
+            63,
+            88
+          ],
+          "back_trim_in_artwork_mm": [
+            72,
+            97,
+            63,
+            88
+          ]
+        },
+        {
+          "title": "Grounding Wrap",
+          "front_trim_mm": [
+            69,
+            94,
+            63,
+            88
+          ],
+          "back_trim_in_artwork_mm": [
+            3,
+            97,
+            63,
+            88
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": "04 - Grounding Wraps",
+      "front_size_mm": [
+        132,
+        182
+      ],
+      "back_artwork_size_mm": [
+        138,
+        188
+      ],
+      "cards": [
+        {
+          "title": "Grounding Wrap",
+          "front_trim_mm": [
+            0,
+            0,
+            63,
+            88
+          ],
+          "back_trim_in_artwork_mm": [
+            72,
+            3,
+            63,
+            88
+          ]
+        },
+        {
+          "title": "Grounding Wrap",
+          "front_trim_mm": [
+            69,
+            0,
+            63,
+            88
+          ],
+          "back_trim_in_artwork_mm": [
+            3,
+            3,
+            63,
+            88
+          ]
+        },
+        {
+          "title": "Grounding Wrap",
+          "front_trim_mm": [
+            0,
+            94,
+            63,
+            88
+          ],
+          "back_trim_in_artwork_mm": [
+            72,
+            97,
+            63,
+            88
+          ]
+        }
+      ]
+    }
+  ],
+  "complete_pack": "../Ready to Print/PRINT - Session 4 Cards - Duplex.pdf"
+}

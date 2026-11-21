@@ -1,0 +1,25 @@
+INITIATIVE TRACKERS - CRICUT EXPLORE 5
+
+12 trackers on 3 Letter sheets, four trackers per sheet. Print SINGLE-SIDED.
+Finished: 3 inches wide, 2 cm flat top, 4 cm drop on each side.
+Unfolded: 76.2 x 100 mm. Folds: 40 and 60 mm from the top.
+Use the revised artwork and overlay together. Test one strip on spare paper to check the fit.
+
+1. Upload one PNG from Print Then Cut as Flat Graphic / Print Then Cut. Set the entire PNG to 158.75 x 206.35 mm (6.25 x 8.124 inches). Keep the transparent gaps between the four trackers.
+2. Upload Four Trackers - Score.svg. Keep its layers grouped and size the whole overlay to 158.75 x 206.35 mm (6.25 x 8.124 inches), matching the PNG. The magenta box supplies the full-sheet alignment bounds.
+3. Select the PNG and the entire overlay, then Align > Center. Ungroup the overlay and hide the magenta Alignment Box with its eye icon. Keep the black fold lines in place and set their Operation to Score.
+4. Select the visible fold lines and the PNG, then ATTACH. Keep their operations as Score and Print Then Cut. Hide the alignment box before Make.
+5. Make with Letter paper, mirroring off. Print through Design Space, with bleed enabled and 100% scale, to add the sensor marks.
+6. Load the print face up on the mat in the shown orientation. Follow the prompts to score with the Explore 5 Scoring Tool. KEEP THE MAT LOADED while changing to the fine-point cutting tool when prompted. Finish cutting, then unload.
+7. Fold both faces down at the scores. The 2 cm center lies across the screen; the two 4 cm faces hang down with names facing outward. The top name reads toward the GM.
+
+Repeat with the same score overlay for all three PNGs. There are eight score lines, at 40, 60, 146.35, and 166.35 mm from the sheet top, split across the two columns. The names on the upper faces are inverted in the flat artwork so they read upright after folding.
+
+The included Letter PDF is for hand cutting. For Cricut, print the PNG project through Design Space.
+
+Sheet 1: Tarn, 8-Ball, Ponderer, Mordrun
+Sheet 2: Electrovore, A. Sop, Nera Sop, Chief
+Sheet 3: PPPPP, Baron Bon Bortish, Mara Venn, Oren Dask
+
+Cricut scoring instructions:
+https://help.cricut.com/hc/en-us/articles/38613473602455-Cricut-Explore-5-How-to-use-the-Scoring-Tool

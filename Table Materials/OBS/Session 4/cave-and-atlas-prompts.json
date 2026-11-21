@@ -1,0 +1,86 @@
+{
+  "created": "2026-11-21",
+  "method": "Built-in image generation",
+  "sources": [
+    "Campaign/Sessions/Session 4.md",
+    "Table Materials/OBS/Session 3/Fresh-Breath Two-Level Habitat Atlas.png"
+  ],
+  "images": [
+    {
+      "name": "Quantum Cave - Entrance - Painted",
+      "refs": [
+        "/home/michaellofink/Documents/Erbium Industries LLC/Table Materials/OBS/Session 4/Fresh-Breath - A Sop Office - Painted.png"
+      ],
+      "prompt": "Create a wide 16:9 player-facing tabletop RPG scene illustration. Match the supplied painted Fresh-Breath illustration: visible confident brush strokes, broad painted color shapes, selective crisp edges, legible geometry, cool slate-blue shadows and restrained warm light. Grounded industrial science fiction. No labels, UI, grid, collage, watermark, text captions, player characters, or spoilers beyond the described scene. The reference supplies rendering style only; build the scene from the following description. View from the south passage into a broad natural basalt cavern roughly 120 by 80 feet, spacious enough for a transport spacecraft. Dark-Side initial state, EMPTY central berth. Four deep evenly spaced landing-gear impressions in the dusty central floor, a discarded portable metal boarding step lying on its side by the left west wall. A thin WHITE mineral band is naturally embedded continuously across the floor and up the walls and ceiling near the foreground threshold; chalky mineral, not emitted light. The irregular natural cave mouth at the far north end opens onto jagged blue-lit lunar rock beneath a black starry sky. Angular layered rock, uneven dusty floor with clear open walking space. Light comes from cool reflected exterior light and a restrained warm off-camera explorer lamp. No ship, buildings, crystals, furnishings, or built staircases. Show this empty cave as a coherent establishing view.",
+      "path": "/home/michaellofink/.codex/generated_images/01a1c260-0e81-73a1-92c4-d0f60ef168ce/exec-38d60ccf-44aa-4a00-be6f-2657fa287d38.png"
+    },
+    {
+      "name": "Quantum Cave - Lift Cavern - Painted",
+      "refs": [
+        "/home/michaellofink/Documents/Erbium Industries LLC/Table Materials/OBS/Session 4/Fresh-Breath - A Sop Office - Painted.png"
+      ],
+      "prompt": "Create a wide 16:9 player-facing tabletop RPG scene illustration. Match the supplied painted Fresh-Breath illustration: visible confident brush strokes, broad painted color shapes, selective crisp edges, legible geometry, cool slate-blue shadows and restrained warm light. Grounded industrial science fiction. No labels, UI, grid, collage, watermark, text captions, player characters, or spoilers beyond the described scene. The reference supplies rendering style only; build the scene from the following description. A natural basalt cavern 50 by 40 feet, viewed from its southeast area toward a fixed NORTH cliff with a ledge 20 feet above the floor. A broad square slab 15 by 15 feet lies at FLOOR LEVEL in a vertical natural recess beneath the ledge; an exposed DARK SPIRAL FOSSIL curls across its top. A matching mineral stain high in the recess shows its upper position level with the ledge. This is a stone quantum lift with no machinery, cables, rails or stairs. A tall walking passage opens on the right northeast wall and a separate small low crawl tunnel only four feet high opens on the left west wall. The upper gallery continues laterally into darkness behind the ledge. Show readable height and walking surfaces in a continuous single view. Muted charcoal rock, pale mineral stains, dusty cool blue shadows and warm low off-camera expedition light; no glowing crystals, people, maintenance case, ladders, or ship.",
+      "path": "/home/michaellofink/.codex/generated_images/01a1c260-0e81-73a1-92c4-d0f60ef168ce/exec-4ebc57b6-3a16-4e00-8506-95c5d977e0ce.png"
+    },
+    {
+      "name": "Quantum Cave - Anomaly Grotto - Painted",
+      "refs": [
+        "/home/michaellofink/Documents/Erbium Industries LLC/Table Materials/OBS/Session 4/Fresh-Breath - A Sop Office - Painted.png"
+      ],
+      "prompt": "Create a wide 16:9 player-facing tabletop RPG scene illustration. Match the supplied painted Fresh-Breath illustration: visible confident brush strokes, broad painted color shapes, selective crisp edges, legible geometry, cool slate-blue shadows and restrained warm light. Grounded industrial science fiction. No labels, UI, grid, collage, watermark, text captions, player characters, or spoilers beyond the described scene. The reference supplies rendering style only; build the scene from the following description. Natural dark-rock chamber roughly 60 by 50 feet. Centerpiece at chest height above a shallow depression: a roughly torso-sized suspended faceted geometric anomaly made of broad translucent pale-blue faces separated by narrow gaps surrounding a brilliant white core. Smaller geometric pieces are visible turning inside; a few detached fragments hover nearby with fine connecting threads of light. Refraction repeats the visible crack in the far rock wall across neighboring transparent faces at different angles. Render the anomaly as an assembled translucent geometric form, with open gaps and nested components, not a mineral crystal cluster or portal. Pale blue light spreads across bare rock and dust. A cropped stone doorway on the left west edge leads into the small traveling room, with a modest silver seam at waist height and a heavy curtain gathered beside its entrance. No people, hand contact, vision of stars, alien inscriptions, extra technological installations or fantasy decoration.",
+      "path": "/home/michaellofink/.codex/generated_images/01a1c260-0e81-73a1-92c4-d0f60ef168ce/exec-ea044caf-5e5e-4a36-a52d-ee9bf9e34451.png"
+    },
+    {
+      "name": "Fresh-Breath - Galley and Mess - Atlas",
+      "refs": [
+        "/home/michaellofink/Documents/Erbium Industries LLC/Table Materials/OBS/Session 4/Fresh-Breath - Galley and Mess - Painted.png",
+        "/home/michaellofink/Documents/Erbium Industries LLC/Table Materials/OBS/Session 3/Fresh-Breath Two-Level Habitat Atlas.png",
+        "/home/michaellofink/Documents/Erbium Industries LLC/Resources/Art/Ancestries/ancestryPortrait_Brenneri.png"
+      ],
+      "prompt": "Edit image 1 while preserving its painted style, warm amber lights, colors, Mara the human cook with glasses and apron, other people, furniture and objects wherever consistent with image 2. Image 2 is the authoritative top-down settlement atlas, left panel entrance level: the galley and mess form a CENTRAL ENCLOSED block with the kitchen along its west side, pantry on its east side, corridor entries north and intake south. Correct the two left windows: replace the exterior sky/rocks with solid interior purple-red bulkhead panels and a small noticeboard. Keep a modest indoor corridor glimpse through the existing doorway; do not show space or outdoors anywhere. The door behind the cook is a closed kitchen storage cupboard; the pantry is on the opposite side of the mess outside this camera view. Replace ONLY the brown-shirted human diner at the far-left background table, currently facing the camera and talking to a human woman, with an adult brenneri: brown-furred otterlike humanoid, rounded ears, broad whiskered pale muzzle, dark nose, otter eyes, furry hands, same brown work shirt and seated eating pose. Use image 3 for species anatomy only, not its clothes, identity or realism. The brenneri must have the same painted rendering as everyone else. Keep all remaining people human. Wide16:9, no other added rooms, text or scenery.",
+      "path": "/home/michaellofink/.codex/generated_images/01a1c260-0e81-73a1-92c4-d0f60ef168ce/exec-b179f049-762d-4c24-b102-d62d8e89f9cc.png"
+    },
+    {
+      "name": "Fresh-Breath - Clinic - Atlas",
+      "refs": [
+        "/home/michaellofink/Documents/Erbium Industries LLC/Table Materials/OBS/Session 4/Fresh-Breath - Clinic - Painted.png",
+        "/home/michaellofink/Documents/Erbium Industries LLC/Table Materials/OBS/Session 3/Fresh-Breath Two-Level Habitat Atlas.png"
+      ],
+      "prompt": "Correct image 1 to the authoritative habitat plan in image 2, preserving its painted sci-fi style, colors, three treatment beds, wash basin, instrument cabinet, folded pilot clothes and medical tray. The clinic is on the entrance level west side, accessed from an INTERIOR CORRIDOR on its east; a separate isolation room lies immediately south. The rear door in image 1 must lead to ISOLATION. Replace its space-view window with an interior observation pane showing the dim enclosed isolation room and part of its single bed and supply shelf. Preserve closed door, doorframe and surrounding bulkhead. No exterior terrain, sky or stars through any door or window. Add a clearly visible open INTERNAL CORRIDOR doorway on the right/east wall at the edge of the composition, showing only indoor hallway wall and light; no exterior exit. Maintain exactly three beds in the main clinic and a separate fourth visible partly through the isolation observation pane. Preserve existing furnishing placement as much as possible, with logical walls and walking clearance. No people or labels. 16:9 painted illustration.",
+      "path": "/home/michaellofink/.codex/generated_images/01a1c260-0e81-73a1-92c4-d0f60ef168ce/exec-c35a2fe1-9450-40c7-bfee-73bfd9221f25.png"
+    },
+    {
+      "name": "Fresh-Breath - Utilities and Maintenance - Atlas",
+      "refs": [
+        "/home/michaellofink/Documents/Erbium Industries LLC/Table Materials/OBS/Session 4/Fresh-Breath - Utilities and Maintenance - Painted.png",
+        "/home/michaellofink/Documents/Erbium Industries LLC/Table Materials/OBS/Session 3/Fresh-Breath Two-Level Habitat Atlas.png"
+      ],
+      "prompt": "Edit image 1 preserving Oren the human maintenance worker, his pose and appearance, opened circulation fan, screws tray, work lamp, painting style, colors and broad composition. Image 2 is the authoritative top-down atlas: lower level AIR PLANT, POWER, WATER are three distinct adjacent rooms with POWER BETWEEN air and water, accessed from the internal corridor along their north side. Correct the open doorway on the left of image 1. Remove the water tanks and water pumps visible beyond it; that doorway opens onto an ENCLOSED CROSS-CORRIDOR with a perpendicular plain wall, pipes running horizontally overhead and a closed doorway across the corridor. This must not appear as a direct passage from air plant into water plant. Preserve all equipment inside the foreground air plant. Solid interior walls and ceiling, no outside views. No extra people or labels. Wide16:9.",
+      "path": "/home/michaellofink/.codex/generated_images/01a1c260-0e81-73a1-92c4-d0f60ef168ce/exec-e5007ea7-08cb-441a-870a-2ffc9e779587.png"
+    },
+    {
+      "name": "Fresh-Breath - A Sop Office - Atlas",
+      "refs": [
+        "/home/michaellofink/Documents/Erbium Industries LLC/Table Materials/OBS/Session 4/Fresh-Breath - A Sop Office - Painted.png",
+        "/home/michaellofink/Documents/Erbium Industries LLC/Table Materials/OBS/Session 3/Fresh-Breath Two-Level Habitat Atlas.png"
+      ],
+      "prompt": "Edit image 1 to follow image 2, the authoritative entrance-level top-down atlas. Preserve the painted style, desk, terminal, papers, mismatched visitor chairs, lighting and all furniture. A Sop's office is a compact room with its public CORRIDOR ENTRANCE to the south, in the foreground behind the viewer; the private FAMILY QUARTERS adjoin to the east, reached through the existing closed door at right. The left/west wall adjoins circulation space, so replace the large left window and all its outdoor rock/star view with a solid purple-red interior wall panel and an unobtrusive wall-mounted maintenance diagram with unreadable simple strokes. Preserve the cabinet below. Keep the right family-quarters door closed; no additional doors, windows or people. Warm desk light and cool cyan strip lights maintain the original palette and 16:9 composition.",
+      "path": "/home/michaellofink/.codex/generated_images/01a1c260-0e81-73a1-92c4-d0f60ef168ce/exec-17bd4d64-99b3-4ec7-bdf1-b4504b76d3ee.png"
+    },
+    {
+      "name": "OutCry IV - Underground Berth - Painted",
+      "path": "/home/michaellofink/.codex/generated_images/01a1c260-0e81-73a1-92c4-d0f60ef168ce/exec-bfbb1847-9c14-4419-b262-c4302729210e.png",
+      "prompt": "Edit this painted cave into its UNDERGROUND state with OutCry IV present. Preserve the exact camera, cavern shape, foreground white mineral band, dusty floor, and left-side discarded boarding step from the input. Replace the distant exterior starry sky and lunar landscape with a solid rough rock face immediately across the former cave mouth. Place a substantial old practical interstellar transport spacecraft occupying the central landing berth, with its four sturdy landing gear planted in the existing floor impressions. Bow points toward the blocked far cave mouth; rear and left flank visible to the viewer, with a boarding ramp lowered on the near left side nearly reaching the discarded step. Design proposal: broad boxy angular fuselage, compact side engine housings, upper forward cockpit, dull gray hull with faded burgundy panels and restrained old ochre service stripes. This is an intact landed vessel that has been systematically stripped for generations: several exterior service access panels stand open, showing EMPTY equipment mounts, disconnected cables and capped hoses; otherwise retain the pressure hull, complete structural frame and landing gear. Dark cockpit and engines, no running reactor lights or thrusters. The cabin through the ramp is dim, with clear passage and empty equipment bays. Ship fits inside the natural cavern with clearance around it, visibly large enough for a crew and cargo. Warm explorer-lamp light from behind viewer and cool blue fill reveal shape and access details; there is no daylight. Hand-painted rendering identical to source, strong broad brushwork and readable forms, 16:9. No people, creatures, brand logos, readable text, annotations or reveal of later visions. Do not turn this into a wreck, shuttle crash, functioning hangar, or luxury vessel.",
+      "refs": [
+        "/home/michaellofink/.codex/generated_images/01a1c260-0e81-73a1-92c4-d0f60ef168ce/exec-38d60ccf-44aa-4a00-be6f-2657fa287d38.png"
+      ]
+    }
+  ],
+  "anomaly_revision": "Make one precise correction to this painted anomaly-grotto image. Inside the left-hand stone doorway, replace ALL visible furniture, folded cloth, cabinets, built lighting fixture, exterior window and starry sky with the interior of a small empty stone room: smooth bare gray stone walls, dusty bare floor with a few overlapping boot prints, a continuous thin SILVER MINERAL SEAM at waist height, and the existing heavy curtain gathered beside the single entrance. This room has one doorway and no windows or furniture. Use reflected pale blue light from the anomaly to illuminate this little room. Keep the entire rest of the image exactly: anomaly scale and position, translucent separated facets, white core, refracted crack, floating fragments, floor depression, surrounding cavern, wide composition, painted brushwork. The traveling room should read as plain stone architecture with a curtain and silver seam.",
+  "outcry_livery_revision": {
+    "reason": "GM correction: OutCry IV is not an Erbium vessel.",
+    "method": "Built-in image generation",
+    "prompt": "Edit only the spacecraft's painted hull colors in this illustration. OutCry IV is NOT an Erbium vessel and must have no purple, violet, magenta, burgundy or reddish-purple livery. Replace every burgundy/purple hull panel including the upper cockpit housing and rear engine surrounds with weathered neutral warm-gray or charcoal-gray paint. Keep the existing thin faded ochre maintenance stripe. Bare metal, dust, chipped paint and empty equipment mounts remain. Preserve the exact ship design, lowered ramp, landing gear, cave, white mineral band, camera, painted brushwork, all lighting and composition. No new branding, logos, text, objects, or people. The result should be the same image with a neutral gray industrial vessel and restrained ochre markings.",
+    "output": "OutCry IV - Underground Berth - Gray.png"
+  }
+}

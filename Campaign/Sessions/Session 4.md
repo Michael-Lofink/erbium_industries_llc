@@ -17,6 +17,10 @@ cssclasses:
 
 **Start:** Fresh-Breath, Dark-Side · **Planned close:** first electrovore encounter resolved; level-up.
 
+**Reward handouts:** [[Campaign/Player Handouts/Session 4/Printing and Cricut|63 × 88 mm cards and Cricut files]] · [[Campaign/GM Notes/Session 4 Rewards and Loans|Award opportunities and proposed loans]].
+
+**Fresh-Breath combat cue:** Cantina Menace · Michael Lofink.
+
 > [!clock]- PES Clock and Timeline
 > ```dataviewjs
 > await dv.view("Campaign/System/PES/view", {mode: "session"});
@@ -24,11 +28,12 @@ cssclasses:
 
 ``````tabs
 --- Opening
+**Music:** [Mass Effect Theme](https://open.spotify.com/track/69ySIzFcdu5MDs7CNNTLLk?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=dc98b8ee-7caf-4b86-a6e1-77527d4ba000) · Jack Wall, Sam Hulick, EA Games Soundtrack
+
 > [!gm-screen]
 > > [!gm-scene]
 > > ```tabs
 > > --- Recap
-> > *Hope (Title Theme), Justin E. Bell*
 > > 
 > > Alright team, let’s begin the debrief.
 > > 
@@ -80,11 +85,13 @@ cssclasses:
 > > | 10:55–11:00 | Aftermath and level-up |
 
 --- Arrival
+**Exterior:** [Cydonia](https://open.spotify.com/track/09apQdrRojzAS1SeWLcDQb) · Inon Zur  
+**Timed interior walk:** [Who's Ready for Tomorrow](https://open.spotify.com/track/4mn5HdatHKN7iFGDes9G8i) · RAT BOY, IBDY
+
 > [!gm-screen]
 > > [!gm-scene]
 > > ```tabs
 > > --- Exterior
-> > *Cydonia, Inon Zur*
 > > Exterior Far
 > > >Fresh-Breath stands among the black rock outcrops, its metal buildings crowded together at different heights. Blue-white lights mark the stairs and connecting platforms. Frost has gathered beneath the roof edges, and wind pushes loose snow across the lower steps, filling the grooves left by boots. Above the roofs, two heavy gun emplacements stand clear of the surrounding stone, their barrels angled toward the sky.
 > > 
@@ -92,7 +99,8 @@ cssclasses:
 > > >Closer to the entrance, replacement panels interrupt the dark cladding with patches of pale, unpainted metal. A ventilation grille rattles against its fastenings. Beside the broad stairs, overlapping tire tracks lead to a shuttered vehicle bay; someone has shoveled the threshold clear and left the shovel leaning against the wall. The entrance itself is a recessed pressure door, its rubber seals sheltered beneath a thick metal frame. An intercom sits beside it at shoulder height, with a small green light beneath the speaker.
 > > 
 > > --- Interior walk
-> > >*Who's Ready for Tomorrow; RAT BOY, IBDY*
+> > **If they detour:** pause the walk and use Settlement for the room they enter. Resume the escort when they continue.
+> > 
 > > >**0:00 — The airlock**
 > > >
 > > >The inner door shudders into its housing. Warm air rolls over you, carrying hot grease, damp clothing, and the sharp smell of welding. PPPPP steps through and beckons you along. Two humans holding rifles rise from mismatched chairs in the intake hall and fall into single file behind you.
@@ -140,12 +148,214 @@ cssclasses:
 > > **Supports:** PPPPP.  
 > > **Possible help:** locate equipment or share a cave warning.
 
+--- Settlement
+> [!gm-tabs]
+> `````tabs
+> --- Getting around
+> **Music:** Cantina Groove · Michael Lofink
+>
+> > [!gm-screen]
+> > > [!gm-scene]
+> > > ### Exploring Fresh-Breath
+> > > Use these rooms whenever the party chooses to look around. The timed arrival walk can pause at a doorway or end when they enter a room; continue with the people present there.
+> > >
+> > > **Entrance level:** the airlock opens into the intake hall. Trading is to the west and the garage to the east; the central mess is flanked by the galley and pantry. The clinic and isolation room are on the west side. The office and family rooms sit along the north corridor, between security and control.
+> > >
+> > > **Lower level:** stairs A and B descend from the west and east ends. Dorms line the north corridor, habitation rooms run down both sides, and the classroom/common room occupies the center. Utilities are to the south; maintenance leads north toward the Well. The emergency exit is beyond the power room’s southern approach.
+> > >
+> > > **Clinic and office:** select their main scene tabs for room descriptions and the existing conversations. Supplies contains the departure arrangements.
+> >
+> > > [!gm-npcs] People and access
+> > > ### Residents to find
+> > > **Mara Venn · Galley:** human cook, early fifties; wire spectacles, flour-marked apron. Counts bowls while talking. Knows meal allocations and which hunting crews are still out; asks visitors about their food.
+> > >
+> > > **Oren Dask · Utilities:** human maintenance worker, late thirties; cropped hair, patched cuff. Servicing a rattling circulation fan. Knows local pipe routes and salvaged ship components; welcomes help while keeping visitors clear of live equipment.
+> > >
+> > > ### Movement and access
+> > > **Before the meeting:** PPPPP wants them seen by Nera and brought to A. Sop. Let a detour become a conversation about where they want to go; an escort can wait nearby while they eat or speak to a resident.
+> > >
+> > > **After the meeting:** follow the agreement made in the office. During an overnight delay, common rooms remain available with the agreed supervision.
+> > >
+> > > Residents ask before admitting visitors to bedrooms or work areas. Armed guards stop entry to the armory and gun controls until A. Sop authorizes it. Stealing or forcing a door draws a response from the people nearby.
+>
+> --- Airlock & intake
+> **Music:** [Cydonia](https://open.spotify.com/track/09apQdrRojzAS1SeWLcDQb) · Inon Zur
+>
+> > [!gm-screen]
+> > > [!gm-scene]
+> > > ### Airlock
+> > > Frost melts into the recessed floor channels as the outer door closes. Pressure indicators and an intercom sit beside the inner door; a bench gives visitors somewhere to remove equipment while the cycle finishes. The broad exterior stairs and the intake hall are the two ways through.
+> > >
+> > > ### Intake hall
+> > > Boot racks, mismatched chairs, and a drying rail narrow the passage beyond the airlock. Two guards watch arrivals from beside the inner door, with room to set bags down for inspection. The mess lies ahead, and side corridors lead toward trading and the garage.
+> > >
+> > > **Interaction:** residents carrying laundry squeeze past the waiting party. Someone asks whether the newcomers’ bags can move off the bench; the guards ask where they intend to go.
+> >
+> > > [!gm-npcs] People and access
+> > > ### Movement and access
+> > > **Before the meeting:** PPPPP wants them seen by Nera and brought to A. Sop. Let a detour become a conversation about where they want to go; an escort can wait nearby while they eat or speak to a resident.
+> > >
+> > > **After the meeting:** follow the agreement made in the office. During an overnight delay, common rooms remain available with the agreed supervision.
+> > >
+> > > Residents ask before admitting visitors to bedrooms or work areas. Armed guards stop entry to the armory and gun controls until A. Sop authorizes it. Stealing or forcing a door draws a response from the people nearby.
+>
+> --- Galley & mess
+> **Music:** [Pick Up the Pieces](https://open.spotify.com/track/2x1LQq8lsUzAA2wNj8yjC9?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=6a8e57a7-444c-4c74-8cee-edd145078f85) · Average White Band
+> **Player screen:** [[Table Materials/OBS/Session 4/Fresh-Breath - Galley and Mess - Atlas.png|Galley and Mara]]
+>
+> > [!gm-screen]
+> > > [!gm-scene]
+> > > ### Galley
+> > > Electrovore strips sizzle on a broad hotplate, and a pan of rendered fat rests under the extractor. Mara works between the cooking surface and a serving counter facing the mess. A shelf speaker plays while she cooks; she turns it down to hear an order.
+> > >
+> > > ### Mess
+> > > Long tables have polished patches where elbows and bowls repeatedly rub the surface. A hunting crew eats near the galley while someone at the next table repairs a glove. Seats open as people finish work or leave for it, so a visitor can join a table without arranging a meeting.
+> > >
+> > > ### Pantry
+> > > Shelves hold weighed meat portions, reused containers, and a board recording the next meal’s allocation. Mara keeps the pantry key on her apron and opens it for deliveries. The party can ask to trade rations or help carry a crate while she counts it in.
+> > >
+> > > **Conversation:** Mara asks what they ate aboard their ship. If asked about the small portions, she explains that the last catches have had to feed more mouths; Nera has been asking about the meal allocations.
+> >
+> > > [!gm-npcs] People and access
+> > > ### Mara Venn · Galley cook
+> > > Human, early fifties; wire spectacles and a flour-streaked apron. Counts bowls while talking and asks anyone standing idle to pass something.
+> > >
+> > > **Wants now:** serve the meal with enough left for the returning hunters.  
+> > > **Knows:** portions have shrunk; which crews have eaten and who is still outside.  
+> > > **With visitors:** curious about their food and willing to trade recipes. Questions about the attack get referred to the hunters; she was working in the galley.  
+> > > **Pressure:** puts a hand over the serving pot when someone demands seconds before everyone has eaten.
+>
+> --- Trading & garage
+> **Music:** tenative signals · Michael Lofink
+>
+> > [!gm-screen]
+> > > [!gm-scene]
+> > > ### Trading
+> > > Repaired lamps and sealed packets fill the shelves behind a scarred counter. Salvage awaiting inspection sits in separate trays; customers bring objects forward to have their condition checked. Baron can help identify something useful or find the resident handling a particular trade.
+> > >
+> > > ### Garage and work stores
+> > > The Grinrunner occupies the center bay, with tire tracks crossing old oil stains on the floor. A charging lead hangs beside the shutter, and tools lie on a bench against the inner wall. The rooms behind the bay hold hunting equipment and recovered parts, with a clear strip left for hauling crates through.
+> > >
+> > > ### Electrical cupboard
+> > > The small room marked ELEC contains labeled breakers and bundled cables feeding the entrance floor. Its door is kept shut, with a repair tag tied to one handle. Oren can explain the labels while inspecting the supply; reaching into the cabinet makes him stop the visitor.
+> > >
+> > > **Before departure:** use Supplies for loans, trades, and PPPPP’s reactions. During an earlier visit, the party can inspect goods offered across the counter and ask about the wreck’s recovered equipment.
+> >
+> > > [!gm-npcs] People and access
+> > > ### Baron Bon Bortish
+> > > Friendly brenneri scavenger; wants approval and hopes the party stays. He can show them common rooms and help find equipment, then checks with PPPPP about vehicles or hunting stores.
+> > >
+> > > **Knows:** the settlement’s daily routines and where recovered supplies were taken.  
+> > > **With visitors:** offers introductions in common rooms and lets residents answer for themselves.
+> > >
+> > > ### Oren Dask · Electrical work
+> > > Human, late thirties; cropped hair and a patched sleeve cuff. Explains a fault by pointing at the part and asks a visitor to hold the lamp.
+> > > 
+> > > **Wants now:** finish servicing a rattling circulation fan before the next shift.  
+> > > **Knows:** the local pipe routes and which machines use salvaged ship parts. A full repair estimate for OutCry IV requires inspecting the ship.  
+> > > **With visitors:** welcomes practical help and offers a look at the work. He keeps visitors clear of live equipment.  
+> > > **Pressure:** stops the job and calls for assistance if someone starts removing essential parts.
+>
+> --- Living quarters
+> **Music:** Cantina Groove · Michael Lofink
+>
+> > [!gm-screen]
+> > > [!gm-scene]
+> > > ### Dorms 1–4
+> > > Bunk frames leave narrow aisles between storage boxes and hanging clothes. Some curtains are drawn around occupied beds while the residents’ next shift waits on the corridor noticeboard. A resident opens the door partway to hear what the visitors want, keeping their voice down for the sleepers.
+> > >
+> > > ### Habitation rooms
+> > > Families share the smaller rooms along the side corridors. Shoes gather outside the doors, and names have been added to old cabin labels by hand. The brenneri child from the arrival walk may peek out again while a parent asks whether the party found their pilot.
+> > >
+> > > ### Classroom and common room
+> > > Exercise books and a jar of short pencils occupy one table; another holds a game interrupted halfway through. A wall diagram shows the habitat’s air and water circuits. People use the room between lessons, making it a place to sit, ask directions, or hear what work is being done downstairs.
+> > >
+> > > ### Washrooms and laundry
+> > > The washrooms have curtained stalls and hooks worn smooth by towels. Next door, machines thump beneath a drying line, and damp clothing collects in numbered baskets. Anyone moving a basket is expected to put it back under its owner’s number.
+> >
+> > > [!gm-npcs] People and access
+> > > ### Baron Bon Bortish
+> > > Friendly brenneri scavenger; wants approval and hopes the party stays. He can show them common rooms and help find equipment, then checks with PPPPP about vehicles or hunting stores.
+> > >
+> > > **Knows:** the settlement’s daily routines and where recovered supplies were taken.  
+> > > **With visitors:** offers introductions in common rooms and lets residents answer for themselves.
+>
+> --- Utilities & Well
+> **Music:** tenative signals · Michael Lofink
+> **Player screen:** [[Table Materials/OBS/Session 4/Fresh-Breath - Utilities and Maintenance - Atlas.png|Air plant and Oren]]
+>
+> > [!gm-screen]
+> > > [!gm-scene]
+> > > ### Air plant
+> > > Filter housings line the wall beside a running blower. Oren has opened one access panel and laid its screws in a shallow tray; a ship’s equipment plate survives beneath newer maintenance labels. Hold the lamp and he’ll show the worn fan mounting that has been making the noise.
+> > >
+> > > ### Power
+> > > Cable trays lead into cabinets with mismatched paint and replacement handles. Load readings are marked beside the gauges, with the latest figures written in pencil. Oren asks visitors to stay in the central aisle while he checks a cabinet.
+> > >
+> > > ### Water
+> > > Insulated pipes connect blue storage tanks to a pump assembly. Condensation has left a dark strip on the floor beneath a repaired joint. The line from the Well enters here before water is distributed through the habitat.
+> > >
+> > > ### Maintenance and the Well passage
+> > > Spare seals and lengths of pipe occupy racks along the maintenance room. The north passage continues toward the subsurface ice harvester known as the Well; a work lamp marks its entrance. Oren can explain the route and arrange to accompany an inspection when his current repair is secure.
+> > >
+> > > ### Emergency exit
+> > > A short stair leads to a pressure door with a cycle panel and an inspection tag. Residents keep the approach clear. Oren can point out where it emerges outside and explain the exit procedure before anyone cycles it.
+> >
+> > > [!gm-npcs] People and access
+> > > ### Oren Dask · Maintenance worker
+> > > Human, late thirties; cropped hair and a patched sleeve cuff. Explains a fault by pointing at the part and asks a visitor to hold the lamp.
+> > >
+> > > **Wants now:** finish servicing a rattling circulation fan before the next shift.  
+> > > **Knows:** the local pipe routes and which machines use salvaged ship parts. A full repair estimate for OutCry IV requires inspecting the ship.  
+> > > **With visitors:** welcomes practical help and offers a look at the work. He keeps visitors clear of live equipment.  
+> > > **Pressure:** stops the job and calls for assistance if someone starts removing essential parts.
+>
+> --- Security & control
+> **Music:** [Detroit City Ambient (Part 1)](https://open.spotify.com/track/0XUBDdyDYXnbozXj5Mtkrk) · Michael McCann
+>
+> > [!gm-screen]
+> > > [!gm-scene]
+> > > ### Security
+> > > A desk faces the corridor approach, with an arrival log beside a charging rack. The guard on duty asks whose business brought the visitors here and calls for that person if the answer needs checking. Stairs A are nearby.
+> > >
+> > > ### Armory
+> > > Locked racks hold weapons beside ammunition storage and a cleaning bench. Fresh cleaning patches lie in a metal tray, and a sign-out sheet records issued equipment. A guard remains with visitors admitted by A. Sop.
+> > >
+> > > ### Control
+> > > The room beside stairs B contains habitat readouts and consoles facing the exterior gun emplacements. A chair has been pushed back from one terminal, leaving a mug ring beside the controls. The operator requires A. Sop’s authorization before allowing visitors to inspect launch records or operate equipment.
+> > >
+> > > ### Gun access
+> > > Service access beyond security and control leads toward the emplacements visible from outside. Frost collects around the exposed fittings. A resident can identify who works a gun shift; responsibility for the attack must come from a witness, records, or the people involved.
+> >
+> > > [!gm-npcs] People and access
+> > > ### Movement and access
+> > > **Before the meeting:** PPPPP wants them seen by Nera and brought to A. Sop. Let a detour become a conversation about where they want to go; an escort can wait nearby while they eat or speak to a resident.
+> > >
+> > > **After the meeting:** follow the agreement made in the office. During an overnight delay, common rooms remain available with the agreed supervision.
+> > >
+> > > Residents ask before admitting visitors to bedrooms or work areas. Armed guards stop entry to the armory and gun controls until A. Sop authorizes it. Stealing or forcing a door draws a response from the people nearby.
+>
+> --- Map
+> **Music:** Cantina Groove · Michael Lofink
+>
+> ![[Table Materials/OBS/Session 3/Fresh-Breath Two-Level Habitat Atlas.png]]
+> `````
+
 --- Clinic
+**Music:** [Home](https://open.spotify.com/track/40E0DYxwAh5L3PDDY90hV4) · Michael McCann
+**Player screen:** [[Table Materials/OBS/Session 4/Fresh-Breath - Clinic - Atlas.png|Clinic]]
+
 > [!gm-screen]
 > > [!gm-scene]
 > > ```tabs
+> > --- Room
+> > ### Clinic
+> > Three treatment beds crowd the room, with a wash basin and instrument cabinet along the wall. One bed holds Chief’s folded flight clothing; a stained dressing sits in a disposal tray beside him. The corridor door lets Nera hear people approaching.
+> >
+> > ### Isolation
+> > A separate bed stands behind the marked door, with its own supply shelf and a chair outside for whoever is watching the patient. Nera uses it when she needs to separate a patient from the main clinic. She can explain the room or admit visitors as treatment allows.
+> > 
 > > --- At the table
-> > *Home, Michael McCann*
 > > Nera brings the party in for a medical check. Chief is already there and asks who survived and what happened to the wreck.
 > > 
 > > **Suggested staging:** the guards wait outside, and PPPPP leaves to report to A. Sop. Chief minimizes his injuries and finds reasons to keep Nera talking to him. He finds her attractive and follows her instructions to stay in her good graces.
@@ -216,9 +426,19 @@ cssclasses:
 > > **With Nera:** minimizes his injuries, seeks her attention, and restrains his aggression to keep her favor.
 
 --- Office
+**Music:** [Detroit City Ambient (Part 1)](https://open.spotify.com/track/0XUBDdyDYXnbozXj5Mtkrk) · Michael McCann
+**Player screen:** [[Table Materials/OBS/Session 4/Fresh-Breath - A Sop Office - Atlas.png|A. Sop’s office]]
+
 > [!gm-screen]
 > > [!gm-scene]
 > > ```tabs
+> > --- Room
+> > ### Office
+> > A worn desk faces the corridor entrance, with two visitor chairs pulled close together. A. Sop keeps maintenance requests beneath a metal paperweight; handwritten revisions crowd the margins. The space beside the desk gives a view of the visitor chairs and the door.
+> >
+> > ### Family quarters
+> > The adjoining living space has made beds, personal storage, and clothes hung to dry. A cup and an unfinished meal sit on a small table. A. Sop and Nera treat these rooms as private; an invitation or a distraction determines whether the party gets a closer look.
+> > 
 > > --- At the table (default)
 > > ### The meeting
 > > A. Sop receives the party with PPPPP beside him. PPPPP argues for killing them because they could expose Fresh-Breath or return with others. A. Sop is open to their departure under conditions of secrecy and permanent separation.
@@ -303,11 +523,12 @@ cssclasses:
 > > **Chief:** claims he returned fire; expects credit for bringing him back alive.
 
 --- Supplies
+**Music:** tenative signals · Michael Lofink
+
 > [!gm-screen]
 > > [!gm-scene]
 > > ```tabs
 > > --- Supplies & travel
-> > *tenative signals, Michael Lofink*
 > > PPPPP starts preparing the party’s departure after the meeting. Fresh-Breath has little to spare; requests beyond A. Sop’s offer need an explanation. He checks the climbing line before handing it over and asks who’s carrying it. The hunting crew expects its equipment back.
 > > 
 > > **Baron:** offers a lamp while PPPPP is occupied, then asks him where the spare cells are. He wants to help and keeps PPPPP involved.
@@ -317,6 +538,8 @@ cssclasses:
 > > | Worn climbing line or lamp         | Hunting crew's equipment; return it afterward. |
 > > | Spare power cell                   | Trade usable salvage.                          |
 > > | Small quantity of medical supplies | Nera asks for replacements from the wreck.     |
+> > 
+> > **Optional expedition kit:** two loaned Overdrive Couplers (one weapon slot each; one loaded three-charge cartridge apiece; spend a charge after a hit to add 1d4 damage) and four single-use Grounding Wraps (electricity resistance 3 for one minute). PPPPP expects the couplers returned. [[Campaign/GM Notes/Session 4 Rewards and Loans|Terms, compatibility, and encounter guidance]] · [[Campaign/Player Handouts/Session 4/Printing and Cricut|Print the cards]].
 > > 
 > > **Hunter's information:** the cave is an electrovore breeding ground because of its abundant Chuckle Vents. The entrance can disappear for days when left unobserved.
 > > 
@@ -357,8 +580,19 @@ cssclasses:
 > > **Resents:** Nera's recognition and attention; being overruled in front of the party.  
 > > **Under pressure:** follows A. Sop's terms; grows impatient with delays and repeated reminders of permission.  
 > > **Chief:** claims he returned fire; expects credit for bringing him back alive.
+> >
+> > ---
+> >
+> > ### Mara Venn · Provisions
+> > **Find her:** galley. Keeps enough food for the returning hunters; can discuss spare portions or trades. Counts bowls during conversation and stops anyone taking seconds before everyone has eaten.
+> >
+> > ### Oren Dask · Tools and repairs
+> > **Find him:** utilities, servicing the circulation fan. Can identify salvaged parts and discuss repair equipment. Welcomes practical help; calls for assistance if visitors remove essential components.
 
 --- Cave
+**Music:** [The Uncertainty Principle](https://open.spotify.com/track/74Me8e65iEdkjwNfLXt3Vi) · Andrew Prahlow  
+**Encounter:** [Robot Getaway](https://open.spotify.com/track/2xP3RG5GgWFGy9SZRox6KO) · Sophus Alf, Troels Rohde Jørgensen · **Escalation:** [Attack of the Glyphids](https://open.spotify.com/track/58RxGt45xfBb9vzIIpVdJf) · Sophus Alf, Troels Rohde Jørgensen
+
 > [!gm-screen]
 > > [!gm-scene]
 > > ````tabs
@@ -399,6 +633,8 @@ cssclasses:
 > > > | Hollow pillars H1 / H2 | A / A | A / A | |
 > > 
 > > --- Entrance
+> > **Player screen:** [[Table Materials/OBS/Session 4/Quantum Cave - Entrance - Painted.png|Dark-Side entrance]] · [[Table Materials/OBS/Session 4/OutCry IV - Underground Berth - Gray.png|Underground ship reveal]]
+> > 
 > > **120 × 80 feet. North:** exterior mouth. **South:** fixed two-bend passage to 2. Landing-gear impressions mark the central berth; a discarded boarding step lies by the west wall. The white mineral boundary encloses the quantum floor, walls, ceiling and exterior opening. The southern passage beyond it is fixed.
 > > 
 > > > The passage opens into a broad cavern, its floor marked by deep, evenly spaced impressions. A metal boarding step lies on its side nearby. A white mineral band crosses the floor and continues around the walls. At the back, a passage slopes downward, bending out of sight between close rock faces.
@@ -454,6 +690,8 @@ cssclasses:
 > > **Safe lull:** DC 14 trained Survival, observing from outside the burst for 1 minute, permits group crossing. **Discharge:** DC 17 trained Crafting, repair tools and conductive scrap, 2 actions adjacent; safe for 10 minutes. Failure leaves the vent active; critical failure triggers it. Remote crust-breaking triggers the eruption.
 > > 
 > > --- Lift
+> > **Player screen:** [[Table Materials/OBS/Session 4/Quantum Cave - Lift Cavern - Painted.png|Lift at Lower]]
+> > 
 > > **50 × 40 feet. Northeast:** passage to 2. **West:** low tunnel to 3. **North:** fixed cliff and gallery ledge, 20 feet up. The spiral-marked **15 × 15-foot slab** moves Lower ↔ Upper. Cliff, recess, floor and exits stay fixed.
 > > 
 > > > Two passages meet beneath a high stone ledge. A broad slab rests in a vertical recess below it, with a dark spiral fossil exposed across its surface. Matching mineral stains mark a space twenty feet above, level with the ledge. Beyond that ledge, a gallery continues into darkness.
@@ -486,16 +724,18 @@ cssclasses:
 > > **Safe lull:** DC 14 trained Survival, observing from outside the burst for 1 minute, permits group crossing. **Discharge:** DC 17 trained Crafting, repair tools and conductive scrap, 2 actions adjacent; safe for 10 minutes. Failure leaves the vent active; critical failure triggers it. Remote crust-breaking triggers the eruption.
 > > 
 > > --- Anomaly
+> > **Area music:** [The Nomai](https://open.spotify.com/track/3zWTP6thyHCj8FVAMoFT4d) · Andrew Prahlow  
+> > **On contact:** [The Ash Twin Project](https://open.spotify.com/track/4RgYLomGIqt5iKhnWVNQPx) · Andrew Prahlow
 > > **60 × 50 feet. West:** Q3’s Deep berth. **Center:** the anomaly above a shallow depression. Floor and walls stay fixed.
 > > 
+> > **Player screen:** [[Table Materials/OBS/Session 4/Quantum Cave - Anomaly Grotto - Painted.png|Anomaly before contact]]
+> > 
 > > ### Seeing the anomaly
-> > *The Nomai, Andrew Prahlow*
 > > >A faceted shape hangs at chest height near the center of the chamber, casting pale blue light across the rock. Broad, translucent faces surround a brilliant white core. Narrow gaps separate them, and through those gaps you can see smaller pieces turning within. A few fragments drift farther out, pause, then slide back into alignment.
 > > >As you move, the stone visible through its surfaces shifts out of place. A crack in the far wall appears several times across neighboring faces, each image at a different angle. Fine threads of light briefly connect the hovering fragments. With each connection comes a faint, dry click, audible over the low vibration you can feel through the soles of your boots.
 > > >As you draw closer, the facets nearest you turn. Their edges separate, opening a narrow gap toward the bright center. Blue light falls across your hands, and the fragments hold that position.
 > > 
 > > ### Contact and vision
-> > *The Ash Twin Project, Andrew Prahlow*
 > > >At the touch, a bright point forms beneath the outstretched fingers. The anomaly’s facets stop moving. Then each separates along a precise edge, opening around the hand in overlapping layers. White light shines through the gaps and casts narrow bands across the chamber. Those bands pass over your equipment, your clothing, your skin. For an instant, you can see the bones of your hands.
 > > >A low vibration travels through the floor and into your chest. The separated facets turn outward, each catching a different view of the cave. You glimpse yourselves from above, from beside the entrance, from somewhere beneath the stone. The images draw together. There is a sharp pressure behind your eyes, and the chamber disappears.
 > > >Stars fill your vision. You recognize the sensation of the Star Dream: the movement, the depth, the certainty of having experienced this before. You follow it toward the moment you remember waking. This time, it continues.
@@ -890,6 +1130,9 @@ cssclasses:
 > > `````
 
 --- Ship
+**Music:** [The Uncertainty Principle](https://open.spotify.com/track/74Me8e65iEdkjwNfLXt3Vi) · Andrew Prahlow
+**Player screen:** [[Table Materials/OBS/Session 4/OutCry IV - Underground Berth - Gray.png|OutCry IV in its berth]]
+
 > [!gm-screen]
 > > [!gm-scene]
 > > ```tabs
@@ -1127,23 +1370,42 @@ cssclasses:
 > > > **Knows:** he woke in the crashed cockpit and fought PPPPP before losing consciousness; woke again under Nera's care.  
 > > > **Unaware:** who crewed the missile platform or ordered the strike.  
 > > > **With Nera:** minimizes his injuries, seeks her attention, and restrains his aggression to keep her favor.
+> > > --- Mara
+> > > ### Mara Venn · Galley cook
+> > > Human, early fifties; wire spectacles and a flour-streaked apron. Counts bowls while talking and asks anyone standing idle to pass something.
+> > > 
+> > > **Wants now:** serve the meal with enough left for the returning hunters.  
+> > > **Knows:** portions have shrunk; which crews have eaten and who is still outside.  
+> > > **With visitors:** curious about their food and willing to trade recipes. Questions about the attack get referred to the hunters; she was working in the galley.  
+> > > **Pressure:** puts a hand over the serving pot when someone demands seconds before everyone has eaten.
+> > > 
+> > > --- Oren
+> > > ### Oren Dask · Maintenance worker
+> > > Human, late thirties; cropped hair and a patched sleeve cuff. Explains a fault by pointing at the part and asks a visitor to hold the lamp.
+> > > 
+> > > **Wants now:** finish servicing a rattling circulation fan before the next shift.  
+> > > **Knows:** the local pipe routes and which machines use salvaged ship parts. A full repair estimate for OutCry IV requires inspecting the ship.  
+> > > **With visitors:** welcomes practical help and offers a look at the work. He keeps visitors clear of live equipment.  
+> > > **Pressure:** stops the job and calls for assistance if someone starts removing essential parts.
 > > > ```
 > > 
 > > --- Music
-> > | Scene | Cue |
+> > | Area or event | Cue |
 > > | --- | --- |
-> > | Recap | Hope (Title Theme) · Justin E. Bell |
-> > | Exterior | [Cydonia](https://open.spotify.com/track/09apQdrRojzAS1SeWLcDQb) · Inon Zur |
-> > | Interior walk | [Who's Ready for Tomorrow](https://open.spotify.com/track/4mn5HdatHKN7iFGDes9G8i) · RAT BOY, IBDY |
-> > | Clinic | [Home](https://open.spotify.com/track/40E0DYxwAh5L3PDDY90hV4) · Michael McCann |
-> > | Office | [Detroit City Ambient (Part 1)](https://open.spotify.com/track/0XUBDdyDYXnbozXj5Mtkrk) · Michael McCann |
-> > | Supplies | tenative signals · Michael Lofink |
-> > | Exploration | [The Uncertainty Principle](https://open.spotify.com/track/74Me8e65iEdkjwNfLXt3Vi) · Andrew Prahlow |
-> > | Combat | [Robot Getaway](https://open.spotify.com/track/2xP3RG5GgWFGy9SZRox6KO) · Sophus Alf, Troels Rohde Jørgensen |
+> > | Opening / recap | [Mass Effect Theme](https://open.spotify.com/track/69ySIzFcdu5MDs7CNNTLLk?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=dc98b8ee-7caf-4b86-a6e1-77527d4ba000) · Jack Wall, Sam Hulick, EA Games Soundtrack |
+> > | Exterior / airlock | [Cydonia](https://open.spotify.com/track/09apQdrRojzAS1SeWLcDQb) · Inon Zur |
+> > | Timed interior walk | [Who's Ready for Tomorrow](https://open.spotify.com/track/4mn5HdatHKN7iFGDes9G8i) · RAT BOY, IBDY |
+> > | Galley / mess / pantry | [Pick Up the Pieces](https://open.spotify.com/track/2x1LQq8lsUzAA2wNj8yjC9?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=6a8e57a7-444c-4c74-8cee-edd145078f85) · Average White Band |
+> > | Common rooms / living quarters | Cantina Groove · Michael Lofink |
+> > | Clinic / isolation | [Home](https://open.spotify.com/track/40E0DYxwAh5L3PDDY90hV4) · Michael McCann |
+> > | Office / security / control | [Detroit City Ambient (Part 1)](https://open.spotify.com/track/0XUBDdyDYXnbozXj5Mtkrk) · Michael McCann |
+> > | Supplies / trading / garage / utilities | tenative signals · Michael Lofink |
+> > | Cave / ship exploration | [The Uncertainty Principle](https://open.spotify.com/track/74Me8e65iEdkjwNfLXt3Vi) · Andrew Prahlow |
+> > | Electrovore combat | [Robot Getaway](https://open.spotify.com/track/2xP3RG5GgWFGy9SZRox6KO) · Sophus Alf, Troels Rohde Jørgensen |
 > > | Combat escalation | [Attack of the Glyphids](https://open.spotify.com/track/58RxGt45xfBb9vzIIpVdJf) · Sophus Alf, Troels Rohde Jørgensen |
 > > | Fresh-Breath combat | Cantina Menace · Michael Lofink |
-> > | Anomaly | [The Nomai](https://open.spotify.com/track/3zWTP6thyHCj8FVAMoFT4d) · Andrew Prahlow |
-> > | Vision | [The Ash Twin Project](https://open.spotify.com/track/4RgYLomGIqt5iKhnWVNQPx) · Andrew Prahlow |
+> > | Anomaly chamber | [The Nomai](https://open.spotify.com/track/3zWTP6thyHCj8FVAMoFT4d) · Andrew Prahlow |
+> > | Vision on contact | [The Ash Twin Project](https://open.spotify.com/track/4RgYLomGIqt5iKhnWVNQPx) · Andrew Prahlow |
 > > 
 > > --- Habitat map
 > > ![[Table Materials/OBS/Session 3/Fresh-Breath Two-Level Habitat Atlas.png]]
@@ -1151,7 +1413,7 @@ cssclasses:
 ``````
 
 > [!info]- Layout and source notes
-> Use Reading view. Select a scene above; its NPCs or rules remain alongside it. Within the cave, select a room on the left and a reference on the right.
+> Use Reading view. Select a scene above; its NPCs or rules remain alongside it. Settlement covers exploration before or after the office meeting, with area music above each room panel. Within the cave, select a room on the left and a reference on the right.
 > 
 > The cave procedures follow the current Session 4 guide, including the return to Q3 at the Upper Gallery after the vision. The former session ending remains in the November 17 backup. Existing proposals and unresolved encounter or repair details remain marked as preparation.
 > 

@@ -1,0 +1,143 @@
+[
+  {
+    "count": 1,
+    "title": "Open Book",
+    "card_type": "",
+    "contents": [
+      "subtitle | Reward Feat",
+      "p2e_start_trait_section",
+      "p2e_trait | common | <span style=\"background-color:#7A4D00;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #FFD88A;box-shadow:0 0 0 2px #FFD88A;text-transform:uppercase;font-variant:normal;\">Homebrew</span>",
+      "p2e_trait | common | <span style=\"background-color:#2E4969;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #A3E1E6;box-shadow:0 0 0 2px #A3E1E6;text-transform:uppercase;font-variant:normal;\">Skill</span>",
+      "p2e_end_trait_section",
+      "property | Prerequisite | Trained in Diplomacy",
+      "text | Gain a <b>+1 circumstance bonus</b> to Diplomacy checks to <b>Make an Impression</b> or <b>Request</b> when you voluntarily disclose a personal motive relevant to the interaction before making the check."
+    ],
+    "tags": [
+      "Session 4",
+      "Homebrew",
+      "Reward Feat"
+    ],
+    "reward_category": "Reward Feat",
+    "color_front": "#27605b",
+    "color_back": "#27605b",
+    "icon_front": "open-book",
+    "icon_back": "open-book",
+    "title_size": "11",
+    "card_font_size": "11",
+    "auto_fit_font_size": false,
+    "icon_back_container": "rounded-square"
+  },
+  {
+    "count": 1,
+    "title": "Familiar Fault",
+    "card_type": "",
+    "contents": [
+      "subtitle | Reward Feat",
+      "p2e_start_trait_section",
+      "p2e_trait | common | <span style=\"background-color:#7A4D00;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #FFD88A;box-shadow:0 0 0 2px #FFD88A;text-transform:uppercase;font-variant:normal;\">Homebrew</span>",
+      "p2e_trait | common | <span style=\"background-color:#2E4969;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #A3E1E6;box-shadow:0 0 0 2px #A3E1E6;text-transform:uppercase;font-variant:normal;\">Skill</span>",
+      "p2e_end_trait_section",
+      "property | Prerequisite | Trained in Crafting",
+      "text | When you <b>Repair</b> an item you have successfully Repaired before, the activity takes <b>1 minute</b>. Use the normal tools, check, and results."
+    ],
+    "tags": [
+      "Session 4",
+      "Homebrew",
+      "Reward Feat"
+    ],
+    "reward_category": "Reward Feat",
+    "color_front": "#27605b",
+    "color_back": "#27605b",
+    "icon_front": "auto-repair",
+    "icon_back": "auto-repair",
+    "title_size": "11",
+    "card_font_size": "11",
+    "auto_fit_font_size": false,
+    "icon_back_container": "rounded-square"
+  },
+  {
+    "count": 1,
+    "title": "Steady Handoff",
+    "card_type": "",
+    "contents": [
+      "subtitle | Reward Feat",
+      "p2e_start_trait_section",
+      "p2e_trait | common | <span style=\"background-color:#7A4D00;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #FFD88A;box-shadow:0 0 0 2px #FFD88A;text-transform:uppercase;font-variant:normal;\">Homebrew</span>",
+      "p2e_trait | common | <span style=\"background-color:#2E4969;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #A3E1E6;box-shadow:0 0 0 2px #A3E1E6;text-transform:uppercase;font-variant:normal;\">Skill</span>",
+      "p2e_end_trait_section",
+      "property | Prerequisite | Trained in Athletics",
+      "text | Gain a <b>+1 circumstance bonus</b> to Athletics checks to <b>Aid</b> when you physically support another creature, such as bracing them or holding their climbing line.",
+      "text | Prepare to Aid and spend your reaction as usual."
+    ],
+    "tags": [
+      "Session 4",
+      "Homebrew",
+      "Reward Feat"
+    ],
+    "reward_category": "Reward Feat",
+    "color_front": "#27605b",
+    "color_back": "#27605b",
+    "icon_front": "hand",
+    "icon_back": "hand",
+    "title_size": "11",
+    "card_font_size": "11",
+    "auto_fit_font_size": false,
+    "icon_back_container": "rounded-square"
+  },
+  {
+    "count": 1,
+    "title": "Working Acquaintance",
+    "card_type": "",
+    "contents": [
+      "subtitle | Reward Feat",
+      "p2e_start_trait_section",
+      "p2e_trait | common | <span style=\"background-color:#7A4D00;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #FFD88A;box-shadow:0 0 0 2px #FFD88A;text-transform:uppercase;font-variant:normal;\">Homebrew</span>",
+      "p2e_trait | common | <span style=\"background-color:#2E4969;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #A3E1E6;box-shadow:0 0 0 2px #A3E1E6;text-transform:uppercase;font-variant:normal;\">Skill</span>",
+      "p2e_end_trait_section",
+      "property | Prerequisite | Trained in Society",
+      "text | After spending <b>10 minutes</b> helping someone with their work, gain a <b>+1 circumstance bonus</b> to Diplomacy checks to <b>Gather Information</b> from that person or their coworkers for the rest of the day."
+    ],
+    "tags": [
+      "Session 4",
+      "Homebrew",
+      "Reward Feat"
+    ],
+    "reward_category": "Reward Feat",
+    "color_front": "#27605b",
+    "color_back": "#27605b",
+    "icon_front": "conversation",
+    "icon_back": "conversation",
+    "title_size": "11",
+    "card_font_size": "11",
+    "auto_fit_font_size": false,
+    "icon_back_container": "rounded-square"
+  },
+  {
+    "count": 1,
+    "title": "Known Ground",
+    "card_type": "",
+    "contents": [
+      "subtitle | Reward Feat",
+      "p2e_start_trait_section",
+      "p2e_trait | common | <span style=\"background-color:#7A4D00;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #FFD88A;box-shadow:0 0 0 2px #FFD88A;text-transform:uppercase;font-variant:normal;\">Homebrew</span>",
+      "p2e_trait | common | <span style=\"background-color:#2E4969;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #A3E1E6;box-shadow:0 0 0 2px #A3E1E6;text-transform:uppercase;font-variant:normal;\">Skill</span>",
+      "p2e_end_trait_section",
+      "property | Prerequisite | Trained in Survival",
+      "text | Gain a <b>+1 circumstance bonus</b> to Survival checks to <b>Sense Direction</b> or <b>Track</b> along a route you have personally traveled before."
+    ],
+    "tags": [
+      "Session 4",
+      "Homebrew",
+      "Reward Feat"
+    ],
+    "reward_category": "Reward Feat",
+    "color_front": "#27605b",
+    "color_back": "#27605b",
+    "icon_front": "compass",
+    "icon_back": "compass",
+    "title_size": "11",
+    "card_font_size": "11",
+    "auto_fit_font_size": false,
+    "icon_back_container": "rounded-square"
+  }
+]

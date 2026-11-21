@@ -1,0 +1,369 @@
+{
+  "dimensions_mm": {
+    "width": 76.2,
+    "face": 40,
+    "bridge": 20,
+    "total": 100
+  },
+  "dimensions_inches": {
+    "width": 3,
+    "face": 1.5748031496062993,
+    "bridge": 0.7874015748031497,
+    "total": 3.937007874015748
+  },
+  "sheets": [
+    {
+      "file": "01 - Party",
+      "characters": [
+        "Tarn",
+        "8-Ball",
+        "Ponderer",
+        "Mordrun"
+      ],
+      "size_inches": [
+        6.25,
+        8.124015748031496
+      ]
+    },
+    {
+      "file": "02 - Electrovore and Clinic",
+      "characters": [
+        "Electrovore",
+        "A. Sop",
+        "Nera Sop",
+        "Chief"
+      ],
+      "size_inches": [
+        6.25,
+        8.124015748031496
+      ]
+    },
+    {
+      "file": "03 - Fresh-Breath Residents",
+      "characters": [
+        "PPPPP",
+        "Baron Bon Bortish",
+        "Mara Venn",
+        "Oren Dask"
+      ],
+      "size_inches": [
+        6.25,
+        8.124015748031496
+      ]
+    }
+  ],
+  "individuals": [
+    {
+      "file": "01 - Tarn",
+      "name": "Tarn",
+      "size_inches": [
+        3,
+        3.937007874015748
+      ],
+      "score_inches": [
+        1.5748031496062993,
+        2.362204724409449
+      ]
+    },
+    {
+      "file": "02 - 8-Ball",
+      "name": "8-Ball",
+      "size_inches": [
+        3,
+        3.937007874015748
+      ],
+      "score_inches": [
+        1.5748031496062993,
+        2.362204724409449
+      ]
+    },
+    {
+      "file": "03 - Ponderer",
+      "name": "Ponderer",
+      "size_inches": [
+        3,
+        3.937007874015748
+      ],
+      "score_inches": [
+        1.5748031496062993,
+        2.362204724409449
+      ]
+    },
+    {
+      "file": "04 - Mordrun",
+      "name": "Mordrun",
+      "size_inches": [
+        3,
+        3.937007874015748
+      ],
+      "score_inches": [
+        1.5748031496062993,
+        2.362204724409449
+      ]
+    },
+    {
+      "file": "05 - Electrovore",
+      "name": "Electrovore",
+      "size_inches": [
+        3,
+        3.937007874015748
+      ],
+      "score_inches": [
+        1.5748031496062993,
+        2.362204724409449
+      ]
+    },
+    {
+      "file": "06 - A. Sop",
+      "name": "A. Sop",
+      "size_inches": [
+        3,
+        3.937007874015748
+      ],
+      "score_inches": [
+        1.5748031496062993,
+        2.362204724409449
+      ]
+    },
+    {
+      "file": "07 - Nera Sop",
+      "name": "Nera Sop",
+      "size_inches": [
+        3,
+        3.937007874015748
+      ],
+      "score_inches": [
+        1.5748031496062993,
+        2.362204724409449
+      ]
+    },
+    {
+      "file": "08 - Chief",
+      "name": "Chief",
+      "size_inches": [
+        3,
+        3.937007874015748
+      ],
+      "score_inches": [
+        1.5748031496062993,
+        2.362204724409449
+      ]
+    },
+    {
+      "file": "09 - PPPPP",
+      "name": "PPPPP",
+      "size_inches": [
+        3,
+        3.937007874015748
+      ],
+      "score_inches": [
+        1.5748031496062993,
+        2.362204724409449
+      ]
+    },
+    {
+      "file": "10 - Baron Bon Bortish",
+      "name": "Baron Bon Bortish",
+      "size_inches": [
+        3,
+        3.937007874015748
+      ],
+      "score_inches": [
+        1.5748031496062993,
+        2.362204724409449
+      ]
+    },
+    {
+      "file": "11 - Mara Venn",
+      "name": "Mara Venn",
+      "size_inches": [
+        3,
+        3.937007874015748
+      ],
+      "score_inches": [
+        1.5748031496062993,
+        2.362204724409449
+      ]
+    },
+    {
+      "file": "12 - Oren Dask",
+      "name": "Oren Dask",
+      "size_inches": [
+        3,
+        3.937007874015748
+      ],
+      "score_inches": [
+        1.5748031496062993,
+        2.362204724409449
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "name": "Tarn",
+      "label": [
+        "TARN"
+      ],
+      "group": "FED 7000 142",
+      "role": "CUSTOM RIG / FIELD MECHANIC",
+      "color": "#f6a5bf",
+      "accent": "#e2c06b",
+      "bg": "#231c32",
+      "motif": "stars",
+      "icon": "headphones",
+      "image": "/home/michaellofink/Documents/Erbium Industries LLC/Resources/Art/Characters/characterPortrait_Tarn.png",
+      "mini": "59137544"
+    },
+    {
+      "name": "8-Ball",
+      "label": [
+        "8-BALL"
+      ],
+      "group": "FED 7000 142",
+      "role": "ANDROID / SIDEARMS",
+      "color": "#85cfed",
+      "accent": "#d9bb75",
+      "bg": "#142433",
+      "motif": "target",
+      "icon": "eight",
+      "image": "/home/michaellofink/Documents/Erbium Industries LLC/Resources/Art/Characters/characterPortrait_8Ball.png",
+      "mini": "59456598"
+    },
+    {
+      "name": "Ponderer",
+      "label": [
+        "PONDERER"
+      ],
+      "group": "FED 7000 142",
+      "role": "OF OCEANUS",
+      "color": "#e59bed",
+      "accent": "#59dbd9",
+      "bg": "#271b3b",
+      "motif": "bubbles",
+      "icon": "mind",
+      "image": "/home/michaellofink/Documents/Erbium Industries LLC/Resources/Art/Characters/characterPortrait_Ponderer.png",
+      "mini": "59275069"
+    },
+    {
+      "name": "Mordrun",
+      "label": [
+        "MORDRUN"
+      ],
+      "group": "FED 7000 142",
+      "role": "STRONGLIMB",
+      "color": "#72d5bc",
+      "accent": "#f0a1d7",
+      "bg": "#162d2a",
+      "motif": "sound",
+      "icon": "mic",
+      "image": "/home/michaellofink/Documents/Erbium Industries LLC/Resources/Art/Characters/characterPortrait_Mordrun.png",
+      "mini": "59102382"
+    },
+    {
+      "name": "Electrovore",
+      "label": [
+        "ELECTROVORE"
+      ],
+      "group": "THE LAST GRIN",
+      "role": "ELECTRICAL DISCHARGE",
+      "color": "#8fe9ff",
+      "accent": "#e9be72",
+      "bg": "#132b3b",
+      "motif": "lightning",
+      "icon": "bolt",
+      "image": "/home/michaellofink/Documents/Erbium Industries LLC/Resources/Art/Creatures/creaturePortrait_Electrovore.webp"
+    },
+    {
+      "name": "A. Sop",
+      "label": [
+        "A. SOP"
+      ],
+      "group": "FRESH-BREATH",
+      "role": "SETTLEMENT LEADER",
+      "color": "#dac089",
+      "accent": "#b9c9ca",
+      "bg": "#2e2922",
+      "motif": "panels",
+      "icon": "habitat"
+    },
+    {
+      "name": "Nera Sop",
+      "label": [
+        "NERA SOP"
+      ],
+      "group": "FRESH-BREATH",
+      "role": "CLINIC",
+      "color": "#90e0d1",
+      "accent": "#efc4ab",
+      "bg": "#16322e",
+      "motif": "pulse",
+      "icon": "medical"
+    },
+    {
+      "name": "Chief",
+      "label": [
+        "CHIEF"
+      ],
+      "group": "FED 7000 142",
+      "role": "PILOT",
+      "color": "#b7b0ed",
+      "accent": "#d5c284",
+      "bg": "#25283d",
+      "motif": "target",
+      "icon": "pilot"
+    },
+    {
+      "name": "PPPPP",
+      "label": [
+        "PPPPP"
+      ],
+      "group": "FRESH-BREATH",
+      "role": "ELECTROVORE HUNTER",
+      "color": "#ddb778",
+      "accent": "#8fc5c9",
+      "bg": "#2e2820",
+      "motif": "target",
+      "icon": "hunter"
+    },
+    {
+      "name": "Baron Bon Bortish",
+      "label": [
+        "BARON BON",
+        "BORTISH"
+      ],
+      "group": "FRESH-BREATH",
+      "role": "SCAVENGER",
+      "color": "#c9b78e",
+      "accent": "#91c6bb",
+      "bg": "#292a23",
+      "motif": "panels",
+      "icon": "salvage"
+    },
+    {
+      "name": "Mara Venn",
+      "label": [
+        "MARA VENN"
+      ],
+      "group": "FRESH-BREATH",
+      "role": "GALLEY",
+      "color": "#f0b88c",
+      "accent": "#d7cfac",
+      "bg": "#3b2820",
+      "motif": "panels",
+      "icon": "pot"
+    },
+    {
+      "name": "Oren Dask",
+      "label": [
+        "OREN DASK"
+      ],
+      "group": "FRESH-BREATH",
+      "role": "MAINTENANCE",
+      "color": "#a8c4d0",
+      "accent": "#e2bc75",
+      "bg": "#213039",
+      "motif": "panels",
+      "icon": "wrench"
+    }
+  ]
+}

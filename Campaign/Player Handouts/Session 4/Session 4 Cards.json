@@ -1,0 +1,337 @@
+[
+  {
+    "count": 1,
+    "title": "Telepath Dedication",
+    "card_type": "",
+    "contents": [
+      "subtitle | Feat 2 • Ponderer",
+      "p2e_start_trait_section",
+      "p2e_trait | common | <span style=\"background-color:#7A4D00;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #FFD88A;box-shadow:0 0 0 2px #FFD88A;text-transform:uppercase;font-variant:normal;\">Uncommon</span>",
+      "p2e_trait | common | <span style=\"background-color:#2E4969;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #A3E1E6;box-shadow:0 0 0 2px #A3E1E6;text-transform:uppercase;font-variant:normal;\">Archetype</span>",
+      "p2e_trait | common | <span style=\"background-color:#2E4969;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #A3E1E6;box-shadow:0 0 0 2px #A3E1E6;text-transform:uppercase;font-variant:normal;\">Dedication</span>",
+      "p2e_trait | common | <span style=\"background-color:#2E4969;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #A3E1E6;box-shadow:0 0 0 2px #A3E1E6;text-transform:uppercase;font-variant:normal;\">Occult</span>",
+      "p2e_end_trait_section",
+      "text | <i>A part of the solution to UNITY.</i>",
+      "text | Gain <b>limited telepathy 30 feet</b>. An existing range of at least 30 feet increases by 30 feet; a shorter range becomes 30 feet. Retain broader language access from existing telepathy.",
+      "text | Become trained in <b>Occultism</b>, or another skill if already trained. Choose Intelligence, Wisdom, or Charisma as your telepath attribute. Gain <b>Share Impression</b> and the Telepath DC progression.",
+      "p2e_ruler",
+      "text | <b>Special: Bonus award.</b> You can select another dedication without first taking two additional Telepath feats."
+    ],
+    "tags": [
+      "Session 4",
+      "Homebrew",
+      "Feat 2 • Ponderer"
+    ],
+    "reward_category": "Feat 2 • Ponderer",
+    "color_front": "#563a69",
+    "color_back": "#563a69",
+    "icon_front": "brain",
+    "icon_back": "brain",
+    "title_size": "11",
+    "card_font_size": "10",
+    "auto_fit_font_size": false,
+    "icon_back_container": "rounded-square"
+  },
+  {
+    "count": 1,
+    "title": "Share Impression",
+    "card_type": "",
+    "contents": [
+      "subtitle | Telepath action • 1 action",
+      "p2e_start_trait_section",
+      "p2e_trait | common | <span style=\"background-color:#2E4969;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #A3E1E6;box-shadow:0 0 0 2px #A3E1E6;text-transform:uppercase;font-variant:normal;\">Concentrate</span>",
+      "p2e_trait | common | <span style=\"background-color:#2E4969;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #A3E1E6;box-shadow:0 0 0 2px #A3E1E6;text-transform:uppercase;font-variant:normal;\">Linguistic</span>",
+      "p2e_trait | common | <span style=\"background-color:#2E4969;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #A3E1E6;box-shadow:0 0 0 2px #A3E1E6;text-transform:uppercase;font-variant:normal;\">Mental</span>",
+      "p2e_trait | common | <span style=\"background-color:#2E4969;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #A3E1E6;box-shadow:0 0 0 2px #A3E1E6;text-transform:uppercase;font-variant:normal;\">Occult</span>",
+      "p2e_end_trait_section",
+      "property | Range | Your telepathy range",
+      "property | Target | 1 willing, visible creature sharing a language",
+      "p2e_ruler",
+      "text | Send a remembered sensory impression lasting up to <b>6 seconds</b>. The target experiences it as a recollection while remaining aware of its surroundings.",
+      "text | Alternatively, invite the target to send an impression as part of your action.",
+      "text | The sender can omit or invent details. Resolve deception using <b>Lie</b>: Deception against the recipient's Perception DC.",
+      "property | Targeting | Line of effect required; mental immunity applies."
+    ],
+    "tags": [
+      "Session 4",
+      "Homebrew",
+      "Telepath action • 1 action"
+    ],
+    "reward_category": "Telepath action • 1 action",
+    "color_front": "#563a69",
+    "color_back": "#563a69",
+    "icon_front": "p2e-1-action",
+    "icon_back": "brain",
+    "title_size": "11",
+    "card_font_size": "10",
+    "auto_fit_font_size": false,
+    "icon_back_container": "rounded-square"
+  },
+  {
+    "count": 1,
+    "title": "Telepath DC and Award",
+    "card_type": "",
+    "contents": [
+      "subtitle | Dedication companion",
+      "p2e_start_trait_section",
+      "p2e_trait | common | <span style=\"background-color:#2E4969;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #A3E1E6;box-shadow:0 0 0 2px #A3E1E6;text-transform:uppercase;font-variant:normal;\">Occult</span>",
+      "p2e_trait | common | <span style=\"background-color:#7A4D00;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #FFD88A;box-shadow:0 0 0 2px #FFD88A;text-transform:uppercase;font-variant:normal;\">Homebrew</span>",
+      "p2e_end_trait_section",
+      "property | Telepath DC | 10 + level + proficiency bonus + chosen attribute modifier",
+      "property | Proficiency | Trained +2; expert +4 at level 9; master +6 at level 17",
+      "text | At level 2 with Charisma +4, your telepath DC is <b>18</b>.",
+      "p2e_ruler",
+      "text | <b>Award:</b> entry prerequisites and restrictions on receiving this bonus dedication are waived. Restrictions from other archetypes still govern later selections.",
+      "text | <b>Further Telepath feats:</b> use normal class-feat selections unless the GM awards another bonus feat."
+    ],
+    "tags": [
+      "Session 4",
+      "Homebrew",
+      "Dedication companion"
+    ],
+    "reward_category": "Dedication companion",
+    "color_front": "#563a69",
+    "color_back": "#563a69",
+    "icon_front": "brain",
+    "icon_back": "brain",
+    "title_size": "11",
+    "card_font_size": "11",
+    "auto_fit_font_size": false,
+    "icon_back_container": "rounded-square"
+  },
+  {
+    "count": 1,
+    "title": "Telepath Communication",
+    "card_type": "",
+    "contents": [
+      "subtitle | Dedication companion",
+      "p2e_start_trait_section",
+      "p2e_trait | common | <span style=\"background-color:#2E4969;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #A3E1E6;box-shadow:0 0 0 2px #A3E1E6;text-transform:uppercase;font-variant:normal;\">Occult</span>",
+      "p2e_trait | common | <span style=\"background-color:#7A4D00;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #FFD88A;box-shadow:0 0 0 2px #FFD88A;text-transform:uppercase;font-variant:normal;\">Homebrew</span>",
+      "p2e_end_trait_section",
+      "text | <b>Limited telepathy:</b> exchange deliberate messages within range using a shared language. You must be aware of the recipient and know its location, with line of effect. Use the timing of ordinary speech. Auditory actions still require sound.",
+      "text | A willing participant can leave a link freely. Mental immunity applies to mental abilities. Ongoing effects use counteract rank <b>half your level, rounded up</b>, and your telepath DC."
+    ],
+    "tags": [
+      "Session 4",
+      "Homebrew",
+      "Dedication companion"
+    ],
+    "reward_category": "Dedication companion",
+    "color_front": "#563a69",
+    "color_back": "#563a69",
+    "icon_front": "conversation",
+    "icon_back": "conversation",
+    "title_size": "11",
+    "card_font_size": "11",
+    "auto_fit_font_size": false,
+    "icon_back_container": "rounded-square"
+  },
+  {
+    "count": 1,
+    "title": "Open Book",
+    "card_type": "",
+    "contents": [
+      "subtitle | Reward Feat",
+      "p2e_start_trait_section",
+      "p2e_trait | common | <span style=\"background-color:#7A4D00;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #FFD88A;box-shadow:0 0 0 2px #FFD88A;text-transform:uppercase;font-variant:normal;\">Homebrew</span>",
+      "p2e_trait | common | <span style=\"background-color:#2E4969;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #A3E1E6;box-shadow:0 0 0 2px #A3E1E6;text-transform:uppercase;font-variant:normal;\">Skill</span>",
+      "p2e_end_trait_section",
+      "property | Prerequisite | Trained in Diplomacy",
+      "text | Gain a <b>+1 circumstance bonus</b> to Diplomacy checks to <b>Make an Impression</b> or <b>Request</b> when you voluntarily disclose a personal motive relevant to the interaction before making the check."
+    ],
+    "tags": [
+      "Session 4",
+      "Homebrew",
+      "Reward Feat"
+    ],
+    "reward_category": "Reward Feat",
+    "color_front": "#27605b",
+    "color_back": "#27605b",
+    "icon_front": "open-book",
+    "icon_back": "open-book",
+    "title_size": "11",
+    "card_font_size": "11",
+    "auto_fit_font_size": false,
+    "icon_back_container": "rounded-square"
+  },
+  {
+    "count": 1,
+    "title": "Familiar Fault",
+    "card_type": "",
+    "contents": [
+      "subtitle | Reward Feat",
+      "p2e_start_trait_section",
+      "p2e_trait | common | <span style=\"background-color:#7A4D00;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #FFD88A;box-shadow:0 0 0 2px #FFD88A;text-transform:uppercase;font-variant:normal;\">Homebrew</span>",
+      "p2e_trait | common | <span style=\"background-color:#2E4969;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #A3E1E6;box-shadow:0 0 0 2px #A3E1E6;text-transform:uppercase;font-variant:normal;\">Skill</span>",
+      "p2e_end_trait_section",
+      "property | Prerequisite | Trained in Crafting",
+      "text | When you <b>Repair</b> an item you have successfully Repaired before, the activity takes <b>1 minute</b>. Use the normal tools, check, and results."
+    ],
+    "tags": [
+      "Session 4",
+      "Homebrew",
+      "Reward Feat"
+    ],
+    "reward_category": "Reward Feat",
+    "color_front": "#27605b",
+    "color_back": "#27605b",
+    "icon_front": "auto-repair",
+    "icon_back": "auto-repair",
+    "title_size": "11",
+    "card_font_size": "11",
+    "auto_fit_font_size": false,
+    "icon_back_container": "rounded-square"
+  },
+  {
+    "count": 1,
+    "title": "Steady Handoff",
+    "card_type": "",
+    "contents": [
+      "subtitle | Reward Feat",
+      "p2e_start_trait_section",
+      "p2e_trait | common | <span style=\"background-color:#7A4D00;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #FFD88A;box-shadow:0 0 0 2px #FFD88A;text-transform:uppercase;font-variant:normal;\">Homebrew</span>",
+      "p2e_trait | common | <span style=\"background-color:#2E4969;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #A3E1E6;box-shadow:0 0 0 2px #A3E1E6;text-transform:uppercase;font-variant:normal;\">Skill</span>",
+      "p2e_end_trait_section",
+      "property | Prerequisite | Trained in Athletics",
+      "text | Gain a <b>+1 circumstance bonus</b> to Athletics checks to <b>Aid</b> when you physically support another creature, such as bracing them or holding their climbing line.",
+      "text | Prepare to Aid and spend your reaction as usual."
+    ],
+    "tags": [
+      "Session 4",
+      "Homebrew",
+      "Reward Feat"
+    ],
+    "reward_category": "Reward Feat",
+    "color_front": "#27605b",
+    "color_back": "#27605b",
+    "icon_front": "hand",
+    "icon_back": "hand",
+    "title_size": "11",
+    "card_font_size": "11",
+    "auto_fit_font_size": false,
+    "icon_back_container": "rounded-square"
+  },
+  {
+    "count": 1,
+    "title": "Working Acquaintance",
+    "card_type": "",
+    "contents": [
+      "subtitle | Reward Feat",
+      "p2e_start_trait_section",
+      "p2e_trait | common | <span style=\"background-color:#7A4D00;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #FFD88A;box-shadow:0 0 0 2px #FFD88A;text-transform:uppercase;font-variant:normal;\">Homebrew</span>",
+      "p2e_trait | common | <span style=\"background-color:#2E4969;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #A3E1E6;box-shadow:0 0 0 2px #A3E1E6;text-transform:uppercase;font-variant:normal;\">Skill</span>",
+      "p2e_end_trait_section",
+      "property | Prerequisite | Trained in Society",
+      "text | After spending <b>10 minutes</b> helping someone with their work, gain a <b>+1 circumstance bonus</b> to Diplomacy checks to <b>Gather Information</b> from that person or their coworkers for the rest of the day."
+    ],
+    "tags": [
+      "Session 4",
+      "Homebrew",
+      "Reward Feat"
+    ],
+    "reward_category": "Reward Feat",
+    "color_front": "#27605b",
+    "color_back": "#27605b",
+    "icon_front": "conversation",
+    "icon_back": "conversation",
+    "title_size": "11",
+    "card_font_size": "11",
+    "auto_fit_font_size": false,
+    "icon_back_container": "rounded-square"
+  },
+  {
+    "count": 1,
+    "title": "Known Ground",
+    "card_type": "",
+    "contents": [
+      "subtitle | Reward Feat",
+      "p2e_start_trait_section",
+      "p2e_trait | common | <span style=\"background-color:#7A4D00;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #FFD88A;box-shadow:0 0 0 2px #FFD88A;text-transform:uppercase;font-variant:normal;\">Homebrew</span>",
+      "p2e_trait | common | <span style=\"background-color:#2E4969;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #A3E1E6;box-shadow:0 0 0 2px #A3E1E6;text-transform:uppercase;font-variant:normal;\">Skill</span>",
+      "p2e_end_trait_section",
+      "property | Prerequisite | Trained in Survival",
+      "text | Gain a <b>+1 circumstance bonus</b> to Survival checks to <b>Sense Direction</b> or <b>Track</b> along a route you have personally traveled before."
+    ],
+    "tags": [
+      "Session 4",
+      "Homebrew",
+      "Reward Feat"
+    ],
+    "reward_category": "Reward Feat",
+    "color_front": "#27605b",
+    "color_back": "#27605b",
+    "icon_front": "compass",
+    "icon_back": "compass",
+    "title_size": "11",
+    "card_font_size": "11",
+    "auto_fit_font_size": false,
+    "icon_back_container": "rounded-square"
+  },
+  {
+    "count": 2,
+    "title": "Overdrive Coupler",
+    "card_type": "",
+    "contents": [
+      "subtitle | Item 2 • Loan",
+      "p2e_start_trait_section",
+      "p2e_trait | common | <span style=\"background-color:#7A4D00;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #FFD88A;box-shadow:0 0 0 2px #FFD88A;text-transform:uppercase;font-variant:normal;\">Homebrew</span>",
+      "p2e_trait | common | <span style=\"background-color:#2E4969;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #A3E1E6;box-shadow:0 0 0 2px #A3E1E6;text-transform:uppercase;font-variant:normal;\">Tech</span>",
+      "p2e_end_trait_section",
+      "property | Usage | 1 weapon upgrade slot; Bulk L",
+      "property | Fits | A tech ranged weapon or a powered melee weapon",
+      "property | Cartridge | 3 charges; Bulk L: □ □ □",
+      "property | Activate | Free action on your turn; once per round",
+      "property | Trigger | Your Strike with this weapon hits, before damage is rolled.",
+      "text | Spend <b>1 charge</b> to add <b>1d4 damage</b> to that Strike. Choose one of the Strike's damage types for this additional damage.",
+      "text | <b>Replace cartridge:</b> spend <b>1 action</b> (manipulate) to swap in a cartridge you are holding.",
+      "text | <b>Install/remove:</b> 10 minutes, repair kit, one free hand. Return to the hunting crew after the expedition."
+    ],
+    "tags": [
+      "Session 4",
+      "Homebrew",
+      "Item 2 • Loan"
+    ],
+    "reward_category": "Item 2 • Loan",
+    "color_front": "#8a4e25",
+    "color_back": "#8a4e25",
+    "icon_front": "p2e-free-action",
+    "icon_back": "lightning-arc",
+    "title_size": "11",
+    "card_font_size": "10",
+    "auto_fit_font_size": false,
+    "icon_back_container": "rounded-square"
+  },
+  {
+    "count": 4,
+    "title": "Grounding Wrap",
+    "card_type": "",
+    "contents": [
+      "subtitle | Item 1 • Consumable",
+      "p2e_start_trait_section",
+      "p2e_trait | common | <span style=\"background-color:#7A4D00;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #FFD88A;box-shadow:0 0 0 2px #FFD88A;text-transform:uppercase;font-variant:normal;\">Homebrew</span>",
+      "p2e_trait | common | <span style=\"background-color:#2E4969;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #A3E1E6;box-shadow:0 0 0 2px #A3E1E6;text-transform:uppercase;font-variant:normal;\">Consumable</span>",
+      "p2e_trait | common | <span style=\"background-color:#2E4969;color:#FFFFFF;display:inline-block;margin:0 -5px;padding:0 3px;border:1px solid #A3E1E6;box-shadow:0 0 0 2px #A3E1E6;text-transform:uppercase;font-variant:normal;\">Tech</span>",
+      "p2e_end_trait_section",
+      "property | Usage | Worn; Bulk L; fit over clothing or armor",
+      "property | Preparation | 1 minute to fit; uses no upgrade slot",
+      "property | Activate | 1 action (manipulate); one free hand",
+      "text | Pull the tab to activate the wrap. Gain <b>electricity resistance 3 for 1 minute</b>. The wrap is consumed when the duration ends.",
+      "text | The conductive layer spreads the charge through a sacrificial backing. Scorched foil and a darkened indicator show when the wrap has been used."
+    ],
+    "tags": [
+      "Session 4",
+      "Homebrew",
+      "Item 1 • Consumable"
+    ],
+    "reward_category": "Item 1 • Consumable",
+    "color_front": "#8a4e25",
+    "color_back": "#8a4e25",
+    "icon_front": "p2e-1-action",
+    "icon_back": "bolt-shield",
+    "title_size": "11",
+    "card_font_size": "11",
+    "auto_fit_font_size": false,
+    "icon_back_container": "rounded-square"
+  }
+]

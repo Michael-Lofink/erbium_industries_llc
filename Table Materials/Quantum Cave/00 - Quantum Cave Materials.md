@@ -16,6 +16,8 @@ audience: gm
 - [[Table Materials/Quantum Cave/Session 4 Packet/Maps/Quantum-Cave-Flowchart.png|Connection flowchart]]
 - [[Table Materials/Quantum Cave/Session 4 Packet/Maps/Quantum-Cover-Placement.png|Movable stone placement]]
 
+[[Table Materials/Quantum Cave/Effects/Electrical Discharge|Electrical Discharge template]]: 10-foot emanation with electrical artwork, Cricut files, and a Letter print PDF.
+
 ## Choose a production bundle
 
 [[Table Materials/Quantum Cave/Pawns/Expanded Kit/Cricut Upload Reference|Cricut upload reference for pawns and vents]] — file links, dimensions, and cutting steps.

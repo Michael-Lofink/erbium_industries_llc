@@ -45,3 +45,7 @@ Ponderer's eventual role in UNITY remains a GM mystery. The general Telepath Ded
 Choosing a different archetype or declining later Telepath feats must not prevent his personal story from continuing. The level-20 Telepath capstone is a combat and perception ability; it does not define or unlock the campaign's endpoint.
 
 See [[Campaign/GM Notes/Continuity/Annabelle the Disc and UNITY Brainstorm|Annabelle, the disc, and UNITY]] for the provisional story discussion and [[Campaign/GM Notes/Continuity/Void Calling Revision and UNITY Keys|the later UNITY text decision]]. Keep those notes and this private advancement note out of player-facing exports. The main [[Rules/Campaign/Archetypes/Telepath|Telepath rules]] include the approved cryptic line.
+
+## Sleeve-sized handouts
+
+[[Campaign/Player Handouts/Session 4/Ponderer Telepath.pdf|Four-card PDF]] · [[Campaign/Player Handouts/Session 4/Ponderer Telepath.json|Editable RPG Cards deck]] · [[Campaign/Player Handouts/Session 4/Printing and Cricut|Print and Cricut instructions]]. Each card is 63 × 88 mm. The dedication card includes Ponderer's exception to the two-additional-feats restriction.

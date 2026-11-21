@@ -38,6 +38,11 @@ This GM-facing index includes optional and proposed card drafts. Share the selec
 - [[Campaign/Player Handouts/Session 3/Session 3 Handouts.json|Session 3 Handouts]]
 - [[Campaign/Player Handouts/Session 3/Session3handout.pdf|Session3handout]]
 
+## Session 4
+
+- [[Campaign/Player Handouts/Session 4/Printing and Cricut|Cards, print files, and Cricut instructions]]
+- [[Campaign/GM Notes/Session 4 Rewards and Loans|GM reward and loan proposals]]
+
 ## Shared setting references
 
 - [[Worldbuilding/Society and Economy/Erbium Credit Trust and Equipment Financing|Equipment financing]]
