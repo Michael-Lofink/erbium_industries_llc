@@ -351,7 +351,13 @@ Print-friendly means white unused space, white base interiors, and restrained in
 
 For alignment, size the grouped overlay and artwork to the same dimensions, select both, and choose **Align → Center**. Then ungroup the overlay, hide the bounding box with its eye icon, and set the fold lines to **Score**. Select the visible fold lines and Print Then Cut artwork and **Attach** to preserve their positions. The box stays hidden during production. Verify that the SVG layers remain separate and that the score positions match the intended folds.
 
-The default initiative-tracker overlay is `Table Materials/Initiative Trackers/Score Overlays/Four Trackers - Score.svg` at **158.75 × 206.35 mm**, matching four trackers arranged two by two. Its eight score lines occupy rows 40, 60, 146.35, and 166.35 mm from the sheet's top. `One Tracker - Score.svg` in the same folder measures **76.2 × 100 mm**, with folds at 40 and 60 mm. Each tracker has a 2 cm bridge and 4 cm faces; its width remains 3 inches. The GM corrected the original inch measurements to centimeters. Use each new project's artwork dimensions and fold positions when adapting these overlays.
+**Use this setup for future initiative trackers:** each unfolded strip measures **76.2 × 100 mm** (3 × 3.937 inches), with **4 cm hanging faces** and a **2 cm flat bridge** across the screen. Score 40 and 60 mm from the strip's top. These corrected centimeter measurements supersede the original 2-inch bridge and 3-inch faces; the width stays 3 inches.
+
+Arrange **four trackers per Letter sheet in a two-by-two layout**, with **6.35 mm (¼-inch) gaps** between columns and rows. The complete artwork and alignment box measure **158.75 × 206.35 mm** (6.25 × 8.124 inches). Twelve trackers use three sheets. Print single-sided, with names on both hanging faces and the bridge. Rotate the upper face and bridge text so they read upright from their intended viewing positions after folding. Keep the portraits or emblems beside the names on the shorter faces.
+
+Use `Table Materials/Initiative Trackers/Score Overlays/Four Trackers - Score.svg` as the score-overlay reference. Its eight score lines occupy rows **40, 60, 146.35, and 166.35 mm** from the artwork's top, with each row split across the two tracker columns. Preserve the separate magenta bounding box and the Center, hide-box, Score, and Attach workflow above. `One Tracker - Score.svg` in the same folder provides the individual **76.2 × 100 mm** version.
+
+Start future tracker work from `Table Materials/Initiative Trackers/Initiative Trackers.md` and its `Source/` folder. Keep the four-tracker PNGs, overlays, three-page Letter PDF, editable sources, and Cricut ZIP consistent after revisions. The Letter PDF is for hand cutting; Cricut production uses the PNGs through Design Space to add registration marks.
 
 Latest pawn kit at handoff:
 
