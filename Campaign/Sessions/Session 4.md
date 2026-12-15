@@ -5,15 +5,38 @@ stamp-start-minute: 8472449
 type: session
 stamp-session-id: pes-mvery3bx-04lsvvz0
 stamp-lapse-size: 16777216
-stamp-status: prep
+stamp-status: completed
 stamp-planned-minutes: 0
-stamp-actual-minutes: 0
-stamp-sync-status: unspecified
+stamp-actual-minutes: 720
+stamp-sync-status: off-stamp
 cssclasses:
   - erbium-session-screen
+stamp-end-lapse: 29
+stamp-end-minute: 8473169
+stamp-commit-id: pes-mvery3bx-04lsvvz0
+elapsed-minutes: 720
 ---
 
 # Session 4
+
+## What happened at Fresh-Breath
+<!-- pes: {"id":"pes-s4-fresh-breath-arrival","actual":495011713,"sync":"off-stamp"} -->
+
+PPPPP brought the crew inside under guard. Nera Sop intercepted them outside her father's office and took them to the clinic, where they recognized Chief by his flight clothes. 8-Ball's attempt to read the clinic computer left pop-ups on Nera's screen. He owned up and cleared them with her permission. Ponderer told Nera what Erbium had done to his people. Tarn told her what it had meant to leave a dying world. Ponderer received **Open Book** and 8-Ball received **Familiar Fault**.
+
+Nera wanted a way out for roughly a hundred people. The hunters bring in fewer electrovores, and some hunters never come back. She asked the crew to find out what her father knows about leaving the moon and bring that information back to her. Ponderer left his handheld comm unit with her. At 8-Ball's suggestion, they arranged to see A. Sop while PPPPP was out hunting. Mordrun had declined a blood draw on religious grounds. Nera invoked isolation protocol, and the guards cuffed all four of them and put them in the room beside the clinic.
+
+Tarn got Chief on the phone. He admitted he had fired first at PPPPP, who outdrew him and brought him in wounded. Chief judged that parts from the wreck could go into a working ship. He also confirmed that he would have to get back into relay range to report to Erbium. In isolation the crew worked on what to say to A. Sop and how to signal one another if the pitch went badly. The GM granted a full night's rest, healing to full, and daily preparations.
+
+**Session 4.1, private.** A couple of hours into the night, Tarn messaged Mordrun about the lag she had seen in his movements aboard the ship. He told her he used a cosmetic hologram because he couldn't grow a beard. He declined to switch it off. She promised to keep the conversation private and reserved the right to ask again when they knew one another better. They went to sleep.
+
+**Session 4.2, out of character.** The players discussed the roles they want to grow into and how to give one another room. Gregory wants a capable shooter who can play the sidekick. Jonah wants room to read people and speak for the crew. Mary Beth wants piloting and battlefield control. Maggie described laying mines, fighting at range, and wanting more scenes with Ponderer. This discussion adds zero PES minutes.
+
+**PES close.** Estimated **+720 minutes** from arrival through completed daily preparations. Allow 60 minutes for intake, the clinic and the crew's planning and call to Chief, about 120 minutes through the late private exchange, 480 minutes for the last sleepers' full rest, and 60 minutes for morning preparations. The wall clock gave no usable PES reading. Count 4.1 inside this night. [[Campaign/Sessions/Session 5|Session 5]] plays back part of the same night and morning.
+
+[[Campaign/Sessions/Transcripts/Session 4 Transcript|Session 4, 4.1 and 4.2 transcript]]
+
+## Original Session 4 preparation
 
 **Start:** Fresh-Breath, Dark-Side · **Planned close:** first electrovore encounter resolved; level-up.
 

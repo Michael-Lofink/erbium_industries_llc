@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Campaign/Sessions/Session 4.md",
-                "mode": "preview",
+                "file": "Worldbuilding/People/Celebrities/Varaska Dren.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Session 4"
+              "title": "Varaska Dren"
             }
           }
         ]
@@ -158,7 +158,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Campaign/Sessions/Session 4.md",
+                "file": "Worldbuilding/People/Celebrities/Varaska Dren.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -192,7 +192,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 290.11279296875
+    "width": 298.007568359375
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -214,51 +214,51 @@
   },
   "active": "579c9cd717e6897d",
   "lastOpenFiles": [
-    "Table Materials/Initiative Trackers/Four Trackers Sheet Preview.png",
-    "Table Materials/Initiative Trackers/Print Then Cut/03 - Fresh-Breath Residents.png",
-    "Table Materials/Initiative Trackers/Print Then Cut/02 - Electrovore and Clinic.png",
-    "Table Materials/Initiative Trackers/Print Then Cut/01 - Party.png",
-    "Table Materials/Initiative Trackers/Score Overlays/Four Trackers - Score.svg",
-    "Table Materials/Initiative Trackers/Artwork SVG/03 - Fresh-Breath Residents.svg",
-    "Table Materials/Initiative Trackers/Artwork SVG/02 - Electrovore and Clinic.svg",
-    "Table Materials/Initiative Trackers/Artwork SVG/01 - Party.svg",
-    "Archive/Backups/Initiative Trackers Two Per Sheet/Print Then Cut/06 - Mara Venn and Oren Dask.png",
-    "Archive/Backups/Initiative Trackers Two Per Sheet/Print Then Cut/04 - Nera Sop and Chief.png",
-    "Archive/Backups/Initiative Trackers Two Per Sheet/Print Then Cut/05 - PPPPP and Baron Bon Bortish.png",
-    "Archive/Backups/Initiative Trackers Two Per Sheet/Print Then Cut",
-    "Archive/Backups/Initiative Trackers Two Per Sheet/Initiative Trackers - Letter.pdf",
-    "Archive/Backups/Initiative Trackers Two Per Sheet/Initiative Trackers - Cricut Kit.zip",
-    "Archive/Backups/Initiative Trackers Two Per Sheet/Artwork SVG",
-    "Archive/Backups/Initiative Trackers Two Per Sheet",
-    "Table Materials/Initiative Trackers/Source/Package Trackers.py",
-    "Archive/Backups/Initiative Trackers Before Centimeter Correction/Render Trackers.cjs",
-    "Archive/Backups/Initiative Trackers Before Centimeter Correction/Build Trackers.py",
-    "Archive/Backups/Initiative Trackers Before Centimeter Correction/Initiative Trackers - Cricut Kit.zip",
-    "Archive/Backups/Initiative Trackers Before Centimeter Correction",
-    "Table Materials/Initiative Trackers/Source/References.md",
-    "Table Materials/Initiative Trackers/Initiative Trackers.md",
+    "Table Materials/Exports/Worldbuilding/People/Varaska Dren.pdf",
+    "Worldbuilding/People/Celebrities/Pell Pocketchange.md",
+    "Table Materials/Exports/Worldbuilding/People/Pell Pocketchange.pdf",
+    "Worldbuilding/People/Celebrities/Lía Meridian.md",
+    "Table Materials/Exports/Worldbuilding/People/Lía Meridian.pdf",
+    "Worldbuilding/People/Celebrities/KE$HRA.md",
+    "Worldbuilding/People/Celebrities/Varaska Dren.md",
+    "Worldbuilding/People/Celebrities/Hondue Last-Tether.md",
+    "Worldbuilding/People/Celebrities/Doble Drift.md",
+    "Table Materials/Exports/Worldbuilding/People/Doble Drift.pdf",
+    "Rules/Campaign/Ancestries/Brenneri/Brenneri.md",
+    "Campaign/GM Notes/Continuity/Early-Lapse 29 Vocal Credits.md",
+    "Resources/Art/Characters/characterPortrait_DobleDrift.png",
+    "Resources/Art/Characters/characterPortrait_Lia.png",
+    "Table Materials/Exports/Player Handouts/Celebrities of the Settled Systems.edit-tmp",
+    "Table Materials/Exports/Player Handouts/Celebrities of the Settled Systems.pdf",
+    "Resources/Art/Characters/characterPortrait_Pell.png",
+    "Resources/Art/Characters/characterPortrait_Varaska.png",
+    "Campaign/Sessions/Session 6.md",
+    "Table Materials/MTG Proxy Workshop/Ms Bumbleflower/Cricut - Bumbleflower and Sol Ring.pdf",
+    "Table Materials/MTG Proxy Workshop/Ms Bumbleflower/Bumbleflower and Sol Ring preview.jpg",
+    "Table Materials/MTG Proxy Workshop/Ms Bumbleflower/tmpj8cu94l7/Cricut - deck and tokens.pdf",
+    "Table Materials/MTG Proxy Workshop/Ms Bumbleflower/tmpj8cu94l7/Hand cut - deck and tokens.pdf",
+    "Table Materials/MTG Proxy Workshop/Ms Bumbleflower/tmpj8cu94l7/Cricut - changes only.pdf",
+    "Table Materials/MTG Proxy Workshop/Ms Bumbleflower/tmpj8cu94l7/Cricut - Bumbleflower and Sol Ring.pdf",
+    "Table Materials/MTG Proxy Workshop/Ms Bumbleflower/tmpj8cu94l7/Reversible cards preview.jpg",
+    "Table Materials/MTG Proxy Workshop/Ms Bumbleflower/tmpj8cu94l7/Deck preview.jpg",
+    "Table Materials/MTG Proxy Workshop/Ms Bumbleflower/tmpj8cu94l7/Bumbleflower and Sol Ring preview.jpg",
+    "Table Materials/MTG Proxy Workshop/Ms Bumbleflower/Edition source/Art/KIYA - Ms Bumbleflower portrait.jpg",
+    "Table Materials/MTG Proxy Workshop/Ms Bumbleflower/tmpdlhznyy0/Reversible cards preview.jpg",
+    "Table Materials/MTG Proxy Workshop/Ms Bumbleflower/Print guide.md",
+    "Table Materials/MTG Proxy Workshop/SKILL.md",
+    "Table Materials/MTG Proxy Workshop/Start here.md",
+    "Campaign/Sessions/Session 5.md",
     "Campaign/Sessions/Session 4.md",
-    "Table Materials/Quantum Cave/Effects/Electrical Discharge.md",
-    "Campaign/Player Handouts/Session 4/Cricut/Two-Sided/Two-Sided Cricut Setup.md",
-    "Campaign/Player Handouts/Session 4/Source/Assets/Icon Credits.md",
-    "Campaign/Player Handouts/Session 4/Session 4 Card Text.md",
+    "Campaign/Sessions/Session 4 - Office Prototype.md",
     "Campaign/00 - Run the Campaign.md",
     "Campaign/Sessions/00 - Session Index.md",
-    "Campaign/Sessions/Session 2.md",
-    "Campaign/Sessions/Session 4 - Office Prototype.md",
-    "Campaign/Sessions/Session 3.md",
-    "Campaign/Adventures/The Last Grin/Fresh-Breath.md",
-    "Table Materials/Quantum Cave/Pawns/Expanded Kit/Cricut Upload Reference.md",
-    "Campaign/GM Notes/Handoffs/Erbium_CoGM_Handoff_Prompt.md",
-    "Campaign/Adventures/The Last Grin/The Last Grin.md",
-    "Campaign/Adventures/The Last Grin/00 - The Last Grin.md",
-    "Campaign/GM Notes/00 - GM Index.md",
-    "Table Materials/Quantum Cave/Session 4 Packet/Quantum Cave Session 4 Guide.md",
-    "Worldbuilding/Locations/Major Hub/Agrio Dysis IV.md",
-    "Worldbuilding/Locations/Major Hub/Zakaron.md",
-    "Worldbuilding/Locations/Major Hub/Theosis.md",
-    "Worldbuilding/People/Celebrities/Hondue Last-Tether.md",
-    "Worldbuilding/Settled Systems Code/Provisions/A4%1&15-2.md",
-    "Worldbuilding/Settled Systems Code/Provisions/A4%7&14-3.md"
+    "Campaign/Sessions/Transcripts/Session 5 Transcript.md",
+    "Campaign/Sessions/Transcripts/Session 4 Transcript.md",
+    "Campaign/Sessions/Transcripts/Session 3 Transcript.md",
+    "Campaign/Sessions/Transcripts/Session 2 Transcript.md",
+    "Campaign/Sessions/Transcripts/Session 1 Transcript.md",
+    "Rules/Campaign/Ancestries/Fonqugon/Fonqugon.md",
+    "Rules/Campaign/Ancestries/Fonqugon/Fonqugon Heritages.md",
+    "Campaign/GM Notes/Table Management/Post-Session 4 Jonah Convo.md"
   ]
 }

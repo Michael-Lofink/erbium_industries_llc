@@ -108,7 +108,7 @@ The vessel sells salvaged cargo when fuel, repairs, or wages require it. A share
 
 Hondue continues to release music from the Last Warrant through independent relays, clan archives, concert recordings, and unauthorized rebroadcasts. His earlier songs remain grounded in Theosis, forge watches, exterior labor, and the people who maintained the buoyant cities:
 
-- **Keep Her Level**
+- **[Keep Her Level](https://open.spotify.com/track/2bYnDNMqwvBvpA6KvKNnQg?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=f9e36664-6347-4ad7-8679-7bd6a456c0c5)**
 - **Three Lights Through the Sulfur**
 - **Ghost Minutes**
 - **Tetherline Home**
@@ -124,7 +124,7 @@ His later work draws from shipboard labor, intercepted cargo, unauthorized passa
 - **Company Cargo**
 - **Bring the Detained Aboard**
 - **Off-Stamp and Outward Bound**
-- **The Last Warrant**
+- **[The Last Warrant](https://open.spotify.com/track/6O0u3JAOGlnQL3Sk0Nd2Ta?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=f9e36664-6347-4ad7-8679-7bd6a456c0c5)**
 
 His recordings commonly begin with a single voice or instrument. Additional voices enter in overlapping responses, followed by strings, drums, electric guitar, industrial percussion, and sampled machinery. Live audiences frequently sing the work responses while Hondue carries the lead verses. Concerts aboard the Last Warrant have been performed in independent ports, repair yards, clanholdings, cargo stations, and the open holds of vessels traveling alongside it.
 

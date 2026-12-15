@@ -45,5 +45,6 @@ This GM-facing index includes optional and proposed card drafts. Share the selec
 
 ## Shared setting references
 
+- [[Table Materials/Exports/Player Handouts/Celebrities of the Settled Systems.pdf|Celebrities of the Settled Systems · Early-Lapse 29]]
 - [[Worldbuilding/Society and Economy/Erbium Credit Trust and Equipment Financing|Equipment financing]]
 - [[Worldbuilding/Settled Systems Code/Creating a Settled Systems Code Players|Administrative code player guidance]]

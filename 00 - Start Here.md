@@ -9,9 +9,9 @@ aliases:
 
 ## Next session
 
-[[Campaign/Sessions/Session 4|Session 4 preparation]] · [[Campaign/00 - Run the Campaign|Run the Campaign]] · [[Campaign/Adventures/The Last Grin/00 - The Last Grin|The Last Grin]]
+[[Campaign/Sessions/Session 6|Session 6 preparation]] · [[Campaign/00 - Run the Campaign|Run the Campaign]] · [[Campaign/Adventures/The Last Grin/00 - The Last Grin|The Last Grin]]
 
-The party is approaching Fresh-Breath. Session 3 is complete, with one hour of elapsed game time. Session 4 remains preparation. The cave encounter and anomaly are prepared material.
+The crew has left A. Sop’s office with leave to collect Chief. Session 6 opens at the clinic before the journey to the Quantum Cave.
 
 [[Table Materials/Quantum Cave/00 - Quantum Cave Materials|Quantum cave maps, pawns, and table reference]] · [[Campaign/System/Campaign Clock|Campaign Clock]] · [[Campaign/Campaign Timeline|Campaign Timeline]]
 

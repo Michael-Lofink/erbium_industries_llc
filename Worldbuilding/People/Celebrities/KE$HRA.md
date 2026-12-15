@@ -53,7 +53,7 @@ Flames instructors disagree about her public influence. Some see decisive action
 
 Her dance-pop combines electronic percussion and heavy bass with distorted synthesizers. Vocals move between talk-singing and melodic hooks, with choruses audiences can shout. Songs draw on parties, attraction, and the practical frustrations of touring: sponsor credits pay a bar tab, or a transit departure sets a deadline for staying out.
 
-**STaMP STaMP** remains her signature song. Other popular releases are **PREDATOR**, **YAP YAP YAP**, and **DRiFT RiDE**. Concert arrangements leave room for spoken asides and changes prompted by the audience.
+**[STaMP STaMP](https://open.spotify.com/track/3rhusuniJFxj93ZbsNWtG8?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=f9e36664-6347-4ad7-8679-7bd6a456c0c5)** remains her signature song. Other popular releases are **[PREDATOR](https://open.spotify.com/track/6E5yOjc0hriIArHFk6QoZo?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=f9e36664-6347-4ad7-8679-7bd6a456c0c5)**, **[YAP YAP YAP](https://open.spotify.com/track/7Dj069er5GSwpqDjYtVROe?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=f9e36664-6347-4ad7-8679-7bd6a456c0c5)**, and **[DRiFT RiDE](https://open.spotify.com/track/4OANSb2YTSeNHY9e5NJQNQ?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=f9e36664-6347-4ad7-8679-7bd6a456c0c5)**. Concert arrangements leave room for spoken asides and changes prompted by the audience.
 
 ## Public Persona
 

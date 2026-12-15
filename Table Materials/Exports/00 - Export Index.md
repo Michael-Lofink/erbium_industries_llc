@@ -40,6 +40,7 @@ These are standalone rendered copies. Edit the working source before producing a
 
 ## Player Handouts
 
+- [[Table Materials/Exports/Player Handouts/Celebrities of the Settled Systems.pdf|Celebrities of the Settled Systems]]
 - [[Table Materials/Exports/Player Handouts/Social Contract Truncated.pdf|Social Contract Truncated]]
 - [[Table Materials/Exports/Player Handouts/Social contract.pdf|Social contract]]
 

@@ -39,10 +39,14 @@ Reusable source illustrations are grouped by subject. Session-specific OBS media
 ## Characters
 
 - [[Resources/Art/Characters/characterPortrait_8Ball.png|characterPortrait_8Ball]]
+- [[Resources/Art/Characters/characterPortrait_DobleDrift.png|Doble Drift]]
 - [[Resources/Art/Characters/characterPortrait_Hondue.png|characterPortrait_Hondue]]
 - [[Resources/Art/Characters/characterPortrait_KE$HRA.png|characterPortrait_KE$HRA]]
+- [[Resources/Art/Characters/characterPortrait_Lia.png|Lía Meridian]]
 - [[Resources/Art/Characters/characterPortrait_Mordrun.png|characterPortrait_Mordrun]]
+- [[Resources/Art/Characters/characterPortrait_Pell.png|Pell Pocketchange]]
 - [[Resources/Art/Characters/characterPortrait_Ponderer.png|characterPortrait_Ponderer]]
+- [[Resources/Art/Characters/characterPortrait_Varaska.png|Varaska Dren]]
 
 ## Creatures
 
