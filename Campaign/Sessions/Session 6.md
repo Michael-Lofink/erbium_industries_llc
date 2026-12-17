@@ -22,16 +22,130 @@ stamp-sync-status: off-stamp
 > await dv.view("Campaign/System/PES/view", {mode: "session"});
 > ```
 
-## Opening debrief
+# A Time for Cheer This Time of Year
+`_Snowflakes_; Mavis Rivers, The River Sisters`
+> Alright team, let's begin the debrief.
+> 
+> ’Twas the offset before you set out to explore,  
+> And the four of you stood at the clinic’s front door.  
+> And while Nera was reading the message you’d sent,  
+> Let’s see how the evening back home had been spent.
+> 
+> At Unity Twenty-Two, somebody sneezed,  
+> And the whole Cradle Colony rippled and wheezed.  
+> Poor Mother Oceanus had come down with flu,  
+> And her little Fonqugons were practically goo.
+> 
+> As the chemicals mixed in a thick, bubbling stew,  
+> The scientists wondered just what they should do.  
+> Now Dreamer lay quiet, his thoughts growing faint,  
+> While Composer gave voice to a lengthy complaint.  
+> He’d started at breakfast and carried through noon,  
+> And the scientists noted, “Another due soon.”
+> 
+> High in Crown, in a home with no sign of a reef,  
+> A family of brenneri sighed with relief.  
+> There was Tarn’s name, with ACTIVE beside it in green,  
+> On the biggest damn holo they’d ever seen.
+> 
+> Tarn’s mother sat down with her tea on her knee,  
+> And counted the jobs on the screen. One, two, three.
+> 
+> The Stronglimbs were well through a bottle of gin,  
+> Sharing stories of drinking and drinking them in.  
+> A man in the corner, his coffee gone cold,  
+> Sat through the tale that he usually told.
+> 
+> At the sound of her footsteps, he pulled out a chair.  
+> The woman walked past it and sat on the stair.
+> 
+> And as for poor 8-Ball, his closest of kin…
 
-> Alright team, let's begin the debrief. Last time, our team discovered that Fresh-Breath offers free Wi-Fi and that PPPPP could have used some help with his privacy settings. By breakfast, the team had read his personal journal. By the time Nera got the cuffs off, she knew she had an older brother. She asked for a minute to think about it. Given what came next, a minute might be all she gets.
->
-> With PPPPP out hunting, 8-Ball introduced Ponderer to Arthur Sop as the crew's designated diplomat. Ponderer offered four pairs of hands and a willingness to go where the hunters would rather keep their distance. Arthur wanted to know how many mouths came with the hands and whether Erbium could follow them here. Eventually he told you where his ancestors left their ship. There's an electrovore nest at the mouth of the Quantum Cave. Somewhere in there is your ride.
->
-> You asked for a key. Arthur told you to figure it out. You asked for your pilot. That, at least, he agreed to. You've sent Nera the good news about the ship. Now somebody has to tell Chief where you're taking him.
+_Turn the page. Pause. Look at Gregory._
 
-## Back for Chief
+> Oh, Gregory, did you think I’d leave that in?
+
+_Return to the page._
+
+> And that will conclude our debriefing, team.  
+> I leave you to wonder, and trust you to dream.
+
+_Let Snowflakes fade out. Return to the clinic._
+
+# Back at the Clinic
 <!-- pes: {"id":"pes-s6-clinic","plan":{"kind":"offset","minutes":0}} -->
+`*The Night Before*; Solar Body`
+
+Chief is up, preparing his stuff, gun returned.
+
+Nera wants to talk with her father before PPPPP gets back, and urges the party out of the settlement .
+nera is still distracted the information she learned from 8-Ball weighing on her. She is hurt by her father, aware of how her very existence has brewed a hate in PPPPP
+
+Nera makes note of "Geyser Weather" rolling in (Snow settles over the mineral crust, concealing fissures. Shortly before an eruption, the snow begins to tremble and lift off the ground.)
+
+The quantum cave will be on the dark side of the moon (the side they are currently on)
+
+# Travel Montage
+`*Little Drummer Boy*; Lindsey Stirling`
+By foot in snow storm / "Geyser Weather"
+
+>Narration traveling from Fresh-Breath to The Entrance of the Quantum Cave on the darkside of the moon describe the snowfall and such. Ask for nitrous-oxide atmosphere save (now DC 18 because the snowfall is concentrating it in the thin atmosphere better.)
+
+
+# The Quantum Cave Entrance
+`*The Uncertainty Principle*; Andrew Prahlow`
+
+````col
+```col-md
+>Mouth of the cave description
+
+>Interior Entrance description
+
+Missing ship? imprint of where it was in the ground but no indication of it moving
+```
+
+```col-md-4
+![[Table Materials/Quantum Cave/Session 4 Packet/Maps/GM-Plate-Q1.png|1200x800]]
+```
+````
+
+
+# Nest Junction
+
+````col
+```col-md
+`*Robot Getaway*; Sophus Alf, Troels Rohde Jorgensen`
+Pack of 2 electrovores resting + 1 special electrovore?
+
+The players level up to level 2 once the special electrovore is defeated
+
+Once electrovores are defeated or almost defeated(?), PPPPP enters distraught saying something about how the party ruined everything. He is introduced to the scene by shooting through the head of `Chief` assuming Chief is still with the party and the fight begins. PPPPP is stupified 2 from atmosphere missing his ventilation mask
+-v
+`*What Child Is This?*; Simply Three`
+
+On PPPPP kill or non-lethal knockout, session ends
+`"And that's where we will pick it up next time."`
+```
+
+```col-md-3
+![[Quantum-Cover-Placement.png|900x500]]
+```
+````
+
+
+
+
+
+
+
+
+
+
+
+
+# Deprecated
+## Back for Chief
+
 
 [[Table Materials/OBS/Session 4/Fresh-Breath - Clinic - Atlas.png|Clinic player screen]]
 

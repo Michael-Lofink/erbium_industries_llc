@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "1dc7116f92b6e8bd",
+        "id": "43a6b78ce89d6b0d",
         "type": "tabs",
         "children": [
           {
-            "id": "579c9cd717e6897d",
+            "id": "31f2d0b1df59558b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Worldbuilding/People/Celebrities/Varaska Dren.md",
-                "mode": "source",
-                "source": false
+                "file": "Campaign/Sessions/Session 6.md",
+                "mode": "preview",
+                "source": true
               },
               "icon": "lucide-file",
-              "title": "Varaska Dren"
+              "title": "Session 6"
             }
           }
         ]
@@ -158,7 +158,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Worldbuilding/People/Celebrities/Varaska Dren.md",
+                "file": "Campaign/Sessions/Session 6.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -192,7 +192,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 298.007568359375
+    "width": 550.802978515625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -212,53 +212,52 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "579c9cd717e6897d",
+  "active": "31f2d0b1df59558b",
   "lastOpenFiles": [
+    "Table Materials/Quantum Cave/Session 4 Packet/Quantum-Cave-Table-Reference.pdf",
+    "Campaign/Sessions/Session 6.md",
+    "Rules/Campaign/Environment/Nitrous-Oxide Atmosphere.md",
+    "Campaign/Sessions/Session 4.md",
+    "Table Materials/Quantum Cave/Session 4 Packet/Quantum Cave Session 4 Guide.md",
+    "Table Materials/OBS/Session 4/Fresh-Breath - Clinic - Atlas.png",
+    "Table Materials/Quantum Cave/Session 4 Packet/Maps/Quantum-Cover-Placement.png",
+    "Table Materials/Quantum Cave/Session 4 Packet/Maps/Quantum-Cover-Placement.svg",
+    "Table Materials/Quantum Cave/Session 4 Packet/Maps/Quantum-Cover-Placement.pdf",
+    "Table Materials/Quantum Cave/Session 4 Packet/Maps/Quantum-Cave-Navigation.svg",
+    "Table Materials/Quantum Cave/Session 4 Packet/Maps/Quantum-Cave-Navigation.png",
+    "Table Materials/Quantum Cave/Session 4 Packet/Maps/Quantum-Cave-Navigation.pdf",
+    "Table Materials/Quantum Cave/Session 4 Packet/Maps/Quantum-Cave-Flowchart.svg",
+    "Table Materials/Quantum Cave/Session 4 Packet/Maps/Quantum-Cave-Flowchart.png",
+    "Table Materials/Quantum Cave/Session 4 Packet/Maps/Quantum-Cave-Flowchart.pdf",
+    "Table Materials/Quantum Cave/Session 4 Packet/Maps/GM-Plate-Q3.png",
+    "Table Materials/Quantum Cave/Session 4 Packet/Maps/GM-Plate-Q3.pdf",
+    "Table Materials/Quantum Cave/Session 4 Packet/Maps/GM-Plate-Q2.png",
+    "Table Materials/Quantum Cave/Session 4 Packet/Maps/GM-Plate-Q2.pdf",
+    "Table Materials/Quantum Cave/Session 4 Packet/Maps/GM-Plate-Q1.png",
+    "Table Materials/Quantum Cave/Session 4 Packet/Maps/GM-Plate-Q1.pdf",
+    "Table Materials/Quantum Cave/Session 4 Packet/START-HERE.md",
+    "Table Materials/Quantum Cave/Session 4 Packet/Session-4-Music.md",
+    "Campaign/Party/Maggie/Tuppie.md",
+    "Campaign/Party/Maggie/The Crew.md",
+    "Campaign/Sessions/Session 5.md",
+    "Campaign/Sessions/Session 3.md",
+    "Campaign/Sessions/Session 4 - Office Prototype.md",
+    "Campaign/Party/Mary Beth/Reen of The Dustbound Voyage (aka Mordrun Stronglimb) Scene.md",
+    "Worldbuilding/People/Celebrities/Varaska Dren.md",
+    "Table Materials/Exports/Player Handouts/Celebrities of the Settled Systems",
+    "Table Materials/Exports/Player Handouts/tmp5ts7ktf0",
     "Table Materials/Exports/Worldbuilding/People/Varaska Dren.pdf",
     "Worldbuilding/People/Celebrities/Pell Pocketchange.md",
-    "Table Materials/Exports/Worldbuilding/People/Pell Pocketchange.pdf",
     "Worldbuilding/People/Celebrities/Lía Meridian.md",
-    "Table Materials/Exports/Worldbuilding/People/Lía Meridian.pdf",
     "Worldbuilding/People/Celebrities/KE$HRA.md",
-    "Worldbuilding/People/Celebrities/Varaska Dren.md",
     "Worldbuilding/People/Celebrities/Hondue Last-Tether.md",
     "Worldbuilding/People/Celebrities/Doble Drift.md",
-    "Table Materials/Exports/Worldbuilding/People/Doble Drift.pdf",
     "Rules/Campaign/Ancestries/Brenneri/Brenneri.md",
     "Campaign/GM Notes/Continuity/Early-Lapse 29 Vocal Credits.md",
-    "Resources/Art/Characters/characterPortrait_DobleDrift.png",
-    "Resources/Art/Characters/characterPortrait_Lia.png",
-    "Table Materials/Exports/Player Handouts/Celebrities of the Settled Systems.edit-tmp",
-    "Table Materials/Exports/Player Handouts/Celebrities of the Settled Systems.pdf",
-    "Resources/Art/Characters/characterPortrait_Pell.png",
-    "Resources/Art/Characters/characterPortrait_Varaska.png",
-    "Campaign/Sessions/Session 6.md",
-    "Table Materials/MTG Proxy Workshop/Ms Bumbleflower/Cricut - Bumbleflower and Sol Ring.pdf",
-    "Table Materials/MTG Proxy Workshop/Ms Bumbleflower/Bumbleflower and Sol Ring preview.jpg",
-    "Table Materials/MTG Proxy Workshop/Ms Bumbleflower/tmpj8cu94l7/Cricut - deck and tokens.pdf",
-    "Table Materials/MTG Proxy Workshop/Ms Bumbleflower/tmpj8cu94l7/Hand cut - deck and tokens.pdf",
-    "Table Materials/MTG Proxy Workshop/Ms Bumbleflower/tmpj8cu94l7/Cricut - changes only.pdf",
-    "Table Materials/MTG Proxy Workshop/Ms Bumbleflower/tmpj8cu94l7/Cricut - Bumbleflower and Sol Ring.pdf",
-    "Table Materials/MTG Proxy Workshop/Ms Bumbleflower/tmpj8cu94l7/Reversible cards preview.jpg",
-    "Table Materials/MTG Proxy Workshop/Ms Bumbleflower/tmpj8cu94l7/Deck preview.jpg",
-    "Table Materials/MTG Proxy Workshop/Ms Bumbleflower/tmpj8cu94l7/Bumbleflower and Sol Ring preview.jpg",
-    "Table Materials/MTG Proxy Workshop/Ms Bumbleflower/Edition source/Art/KIYA - Ms Bumbleflower portrait.jpg",
-    "Table Materials/MTG Proxy Workshop/Ms Bumbleflower/tmpdlhznyy0/Reversible cards preview.jpg",
     "Table Materials/MTG Proxy Workshop/Ms Bumbleflower/Print guide.md",
     "Table Materials/MTG Proxy Workshop/SKILL.md",
     "Table Materials/MTG Proxy Workshop/Start here.md",
-    "Campaign/Sessions/Session 5.md",
-    "Campaign/Sessions/Session 4.md",
-    "Campaign/Sessions/Session 4 - Office Prototype.md",
     "Campaign/00 - Run the Campaign.md",
-    "Campaign/Sessions/00 - Session Index.md",
-    "Campaign/Sessions/Transcripts/Session 5 Transcript.md",
-    "Campaign/Sessions/Transcripts/Session 4 Transcript.md",
-    "Campaign/Sessions/Transcripts/Session 3 Transcript.md",
-    "Campaign/Sessions/Transcripts/Session 2 Transcript.md",
-    "Campaign/Sessions/Transcripts/Session 1 Transcript.md",
-    "Rules/Campaign/Ancestries/Fonqugon/Fonqugon.md",
-    "Rules/Campaign/Ancestries/Fonqugon/Fonqugon Heritages.md",
-    "Campaign/GM Notes/Table Management/Post-Session 4 Jonah Convo.md"
+    "Campaign/Sessions/00 - Session Index.md"
   ]
 }
