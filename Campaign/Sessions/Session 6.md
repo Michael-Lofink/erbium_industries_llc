@@ -74,7 +74,7 @@ _Let Snowflakes fade out. Return to the clinic._
 
 # Back at the Clinic
 <!-- pes: {"id":"pes-s6-clinic","plan":{"kind":"offset","minutes":0}} -->
-`*The Night Before*; Solar Body`
+*The Night Before*; Solar Body
 
 Chief is up, preparing his stuff, gun returned.
 
@@ -86,17 +86,19 @@ Nera makes note of "Geyser Weather" rolling in (Snow settles over the mineral cr
 The quantum cave will be on the dark side of the moon (the side they are currently on)
 
 # Travel Montage
-`*Little Drummer Boy*; Lindsey Stirling`
+*Little Drummer Boy*; Lindsey Stirling
 By foot in snow storm / "Geyser Weather"
 
 >Narration traveling from Fresh-Breath to The Entrance of the Quantum Cave on the darkside of the moon describe the snowfall and such. Ask for nitrous-oxide atmosphere save (now DC 18 because the snowfall is concentrating it in the thin atmosphere better.)
 
 
 # The Quantum Cave Entrance
-`*The Uncertainty Principle*; Andrew Prahlow`
+*The Uncertainty Principle*; Andrew Prahlow
 
 ````col
 ```col-md
+flexGrow=1
+===
 >Mouth of the cave description
 
 >Interior Entrance description
@@ -104,16 +106,20 @@ By foot in snow storm / "Geyser Weather"
 Missing ship? imprint of where it was in the ground but no indication of it moving
 ```
 
-```col-md-4
-![[Table Materials/Quantum Cave/Session 4 Packet/Maps/GM-Plate-Q1.png|1200x800]]
+```col-md
+flexGrow=4
+===
+![[Table Materials/Quantum Cave/Session 4 Packet/Maps/GM-Plate-Q1.png]]
 ```
 ````
 
 
 # Nest Junction
-
+*The Uncertainty Principle*; Andrew Prahlow
 ````col
 ```col-md
+flexGrow=2
+===
 `*Robot Getaway*; Sophus Alf, Troels Rohde Jorgensen`
 Pack of 2 electrovores resting + 1 special electrovore?
 
@@ -124,18 +130,23 @@ Once electrovores are defeated or almost defeated(?), PPPPP enters distraught sa
 `*What Child Is This?*; Simply Three`
 
 On PPPPP kill or non-lethal knockout, session ends
-`"And that's where we will pick it up next time."`
+
+"And that's where we will pick it up next time."
 ```
 
-```col-md-3
-![[Quantum-Cover-Placement.png|900x500]]
+```col-md
+flexGrow=3
+===
+![[Quantum-Cover-Placement.png]]
 ```
 ````
 
 
 
 
+# Stat Blocks
 
+Electrovore, Special Electrovore, PPPPP
 
 
 
