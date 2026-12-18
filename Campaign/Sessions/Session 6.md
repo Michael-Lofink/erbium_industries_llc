@@ -177,9 +177,9 @@ Two resting weak electrovores and one Siphoning Electrovore.
 
 The players reach level 2 once the Siphoning Electrovore is defeated.
 
-Once electrovores are defeated, PPPPP enters distraught saying something about how the party ruined everything. He is introduced to the scene by shooting through the head of `Chief` assuming Chief is still with the party and the fight begins. PPPPP is stupified 2 from atmosphere missing his ventilation mask
--v
-`*What Child Is This?*; Simply Three`
+**Jonah** · Give him the [[Campaign/Player Handouts/Session 6/Ponderer Empath - Duplex.pdf|four Empath cards]] as [[Campaign/Party/Jonah/Ponderer Empath Advancement|Ponderer’s level-2 award]]. He keeps his class feat. Diplomacy is already trained, so ask him to pick another skill. Read Emotion costs one action within 15 feet.
+
+**PPPPP’s entrance** · When the last electrovore falls or flees, use the passage below. PPPPP is stupefied 2 from breathing the atmosphere without his ventilation mask.
 
 On PPPPP kill or non-lethal knockout, session ends
 
@@ -195,6 +195,31 @@ flexGrow=3
 
 
 
+
+## Ponderer’s first reading
+
+`*What Child Is This?*; Simply Three`
+
+*As PPPPP comes into the junction, give the first feeling to Jonah alone. Wait until he’s within 15 feet of Ponderer with an open path between them. If he comes in farther away, start with what everyone sees and save the feeling until they’re close enough.*
+
+> Ponderer, do you remember dipping an arm into Oceanus and picking up a little of what somebody else had been feeling? Sometimes, even after you’d pulled your arm out, it took a while for all your little brains to spread back out again.
+>
+> They’re huddled up against your primary now. For a second you feel the awful panic of watching somebody you love get ready to leave. You’d give just about anything to get them to stay.
+>
+> Ponderer, you can point to the very spot on the cave floor where that panic’s coming from. It’s right at the mouth of the passage behind you, and whoever’s feeling it has just—
+
+```dataviewjs
+await dv.view("Campaign/System/Soundboard/view", { label: "Gunshot", file: "Resources/Audio/Quantum Cave - Rifle Shot.wav" });
+```
+
+**Everyone**
+
+> *The sound of a gunshot*. Who's the closest to Chief? `(8-ball and Tarn have darkvision, Ponderer has low light, and Mordrun has nada.)` You see the brain matter splat on the ground in front of him, and tracing from the ground up to his head, you see the gaping, oozing hole right above Chief's brow where a bullet has just ripped from the back of his skull through the front, and Chief collapses to the ground.
+
+
+"You took him away from me. I hate you I hate I hate you I hate you I hate you."
+
+Roll initiative.
 
 ## PPPPP’s transformations
 
@@ -529,7 +554,7 @@ Use the level-1 encounter recommended in the rewards note. Set **two weak electr
 - Signal the vents with trembling dust, comm interference and blue sparks. Disturbing the crust triggers a 10-foot burst, DC 17 basic Reflex, 2d6 electricity. Each vent takes ten minutes to reset. Electrovores are immune. A character outside the burst can spend one minute watching for a safe lull with DC 14 trained Survival. [[Rules/Campaign/Hazards/Chuckle Vent|Full hazard and Crafting option]]
 - For the group dynamics discussed in 4.2, give Ponderer room to coordinate, ask Mordrun where he places his field, and let Tarn choose her sightline or mine placement once she knows where allies will stand. 8-Ball has a shot at a feeding creature and a reason to decide how much of Sven'a's help the others get to see.
 
-**Close on the first resolved cave encounter.** Give the players time to describe what they do with the game they came to hunt or what they learned by getting through. At the planned level-2 milestone, give Jonah the four Telepath cards and confirm Ponderer's chosen attribute. If the crew takes another route and the encounter stays ahead of them, record their room, observers and cave states for the next opening. [[Campaign/Party/Jonah/Ponderer Telepath Advancement|Level-2 award]] · [[Campaign/Player Handouts/Session 4/Printing and Cricut|Cards]]
+**Close on the first resolved cave encounter.** Give the players time to describe what they do with the game they came to hunt or what they learned by getting through. At the planned level-2 milestone, give Jonah the four Empath cards and record his skill choice. If the crew takes another route and the encounter stays ahead of them, record their room, observers and cave states for the next opening. [[Campaign/Party/Jonah/Ponderer Empath Advancement|Ponderer’s level-2 award]] · [[Campaign/Player Handouts/Session 6/Printing and Cricut|Empath printing and Cricut]]
 
 ## If they reach the ship or go deeper
 

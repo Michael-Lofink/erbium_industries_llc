@@ -9,6 +9,10 @@ audience: gm
 
 This GM-facing index includes optional and proposed card drafts. Share the selected approved files with players. Personal character materials stay with the [[Campaign/Party/00 - Party Index|party notes]].
 
+## Session 6 · Ponderer
+
+[[Campaign/Player Handouts/Session 6/Ponderer Empath - Duplex.pdf|four Empath cards]] · [[Campaign/Player Handouts/Session 6/Printing and Cricut|Empath printing and Cricut]] · [[Campaign/Player Handouts/Session 6/Ponderer Empath.json|RPG Cards JSON]]
+
 ## Agreements
 
 - [[Campaign/Player Handouts/Agreements/Social Contract Truncated|Social Contract Truncated]]

@@ -5,6 +5,9 @@ updated: 2026-11-21
 ---
 # Session 4 Cards: Printing and Cricut
 
+> [!important] Session 6 replacement
+> Use the [[Campaign/Player Handouts/Session 6/Ponderer Empath - Duplex.pdf|four Empath cards]] for Jonah. Skip the old Telepath sheet in this historical pack. The other rewards and loans are unchanged.
+
 Every finished card is **63 × 88 mm**, the RPG Cards setting **Poker EU, MtG - 63mm x 88mm**. The complete pack contains 15 cards: four for Ponderer, five optional reward feats, two couplers, and four grounding wraps.
 
 ## Fronts and backs on the same cardstock

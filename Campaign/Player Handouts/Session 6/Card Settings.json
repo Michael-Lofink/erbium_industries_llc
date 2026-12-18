@@ -1,0 +1,17 @@
+{
+  "card_size": "63mm,88mm",
+  "card_width": "63mm",
+  "card_height": "88mm",
+  "card_arrangement": "doublesided",
+  "page_size": "215.9mm,279.4mm",
+  "page_width": "215.9mm",
+  "page_height": "279.4mm",
+  "page_rows": "3",
+  "page_columns": "3",
+  "back_bleed_width": "0mm",
+  "back_bleed_height": "0mm",
+  "rounded_corners": true,
+  "crop_marks": false,
+  "card_spacing": "2mm",
+  "default_auto_fit_font_size": false
+}

@@ -230,7 +230,7 @@ Void Calling was revised in `Rules/Campaign/Afflictions/Void Calling.md`: Exposu
 
 The party consists of Jonah's Ponderer, Gregory's 8-Ball, Maggie's Tarn, and Mary Beth's Reen, who is appearing as Mordrun Stronglimb through a holoskin. Tarn is a woman and uses she/her pronouns. Reen's identity is a player-character secret. Consult the character files for current abilities and relationships. Jonah received Bon Mot alongside Diplomacy Skill Paragon. I choose which unique anomaly ability each character receives.
 
-Ponderer is planned to receive Telepath Dedication as a bonus feat at level 2, with its dedication lock waived so his normal class-feat selection remains open. The homebrew playtest implementation is `Rules/Campaign/Archetypes/Telepath.md`; its architecture and sample progressions are in `Campaign/GM Notes/Continuity/Telepath Archetype Design.md`; his exact award is in `Campaign/Party/Jonah/Ponderer Telepath Advancement.md`. Only the dedication is free unless I grant more. This is planned advancement, not a completed level-up. Ponder Unity and the existing level-1 sheets remain unchanged. The archetype's level-20 ability does not define or unlock UNITY. Keep the private design and advancement notes out of player-facing exports.
+Ponderer is planned to receive Empath Dedication as a bonus feat at level 2. See `Campaign/Party/Jonah/Ponderer Empath Advancement.md`, `Rules/Campaign/Archetypes/Empath.md` and `Campaign/GM Notes/Continuity/Empath Archetype Design.md`. His normal class feat remains open and the two-feat lock for Empath is waived. Empath and Telepath remain mutually exclusive. Only the dedication is free. Leave Ponder Unity and his level-1 sheets intact. Keep GM notes private.
 
 Sessions run from 8:00 to 11:00 p.m. Session 3 ended with the party approaching Fresh-Breath on The Last Grin. I fixed elapsed in-game time for that session at one hour. Session 4 is preparation in progress. Its intended progression is arrival, Nera's clinic with Chief, A. Sop's office, supplies and travel, quantum cave discovery, and an electrovore encounter followed by a planned level-up. These are planned scenes, and play can change their order or outcome.
 
@@ -335,7 +335,7 @@ For ordinary printing, use PDFs with embedded fonts and vector text. For Cricut,
 
 **Larger cards are appropriate when the material benefits from the extra space**, including a combined setup or substantial table reference like the earlier Tim, Tam, and Tom setup. Choose the format for how the card will be used and state its dimensions in the delivery and printing notes. Use the existing larger-format source when available; its exact dimensions and file location have not been verified for this handoff. Ordinary player reward and equipment cards default to the sleeve size above.
 
-The current reusable bundle is `Campaign/Player Handouts/Session 4/`. Start with `Printing and Cricut.md`, `Session 4 Cards.json`, and the `Source/` folder for rendering and packaging. Separate decks are `Ponderer Telepath.json`, `Minor Reward Feats.json`, and `Fresh-Breath Loans.json`.
+For Ponderer use `Campaign/Player Handouts/Session 6/Ponderer Empath.json` and its printing note. The earlier Session 4 bundle supplies the remaining reward and loan sheets and reference assets. Its first sheet is superseded.
 
 ### Music and physical assets
 

@@ -197,7 +197,7 @@ Use one suitable interaction next session to give Ponderer room to attempt the a
 
 ### Mechanics to apply or check
 
-Apply the accepted Charisma increase consistently when updating Ponderer's materials, and provide Open Book using its current approved wording. Confirm the list of retained Size Up assets with Jonah. Keep the planned Telepath advancement tied to its own award record when checking level-dependent values.
+Apply the accepted Charisma increase consistently when updating Ponderer's materials, and provide Open Book using its current approved wording. Confirm the list of retained Size Up assets with Jonah. The 2026-12-18 revision replaces the planned Telepath award with [[Campaign/Party/Jonah/Ponderer Empath Advancement|Empath Dedication at level 2]].
 
 Revisit the Digital Assessment ruling against the published entry. The post-meeting review raised the possibility of using its Recall Knowledge component through stored records or existing knowledge, given the absence of an explicit active-connection requirement in the entry. That is a rules interpretation to resolve with Michael; the meeting itself retained the infosphere restriction. Also check Digital Diversion's own targeting and equipment requirements before deciding where it can operate. [Published envoy reference](https://app.demiplane.com/nexus/starfinder2e/classes/envoy)
 
@@ -213,6 +213,6 @@ Address the group's perception of danger when working on pace. Jonah consistentl
 
 ## Related notes
 
-[[Campaign/Party/Jonah/PondererLevel1Sheet/Ponderer Character Sheet Level 1|Ponderer's character sheet]] · [[Campaign/Party/Jonah/Ponderer (of Oceanus) Scene|Ponderer's opening scene]] · [[Campaign/Party/Jonah/Ponderer Telepath Advancement|Telepath advancement]] · [[Campaign/GM Notes/Session 4 Rewards and Loans|Session 4 rewards and loans]] · [[Campaign/Player Handouts/Session 4/Session 4 Card Text|Current card mechanics]] · [[Campaign/Player Handouts/Agreements/Social contract|Social contract]]
+[[Campaign/Party/Jonah/PondererLevel1Sheet/Ponderer Character Sheet Level 1|Ponderer's character sheet]] · [[Campaign/Party/Jonah/Ponderer (of Oceanus) Scene|Ponderer's opening scene]] · [[Campaign/Party/Jonah/Ponderer Empath Advancement|Empath advancement]] · [[Campaign/GM Notes/Session 4 Rewards and Loans|Session 4 rewards and loans]] · [[Campaign/Player Handouts/Session 6/Printing and Cricut|Empath cards]] · [[Campaign/Player Handouts/Session 4/Session 4 Card Text|Earlier rewards]] · [[Campaign/Player Handouts/Agreements/Social contract|Social contract]]
 
 [[Campaign/GM Notes/Table Management/Jonah Pain Point Transcript|Jonah Pain Point Transcript]] records an earlier discussion about reactions to unfamiliar mechanics during the one-shot. It provides separate background on communication at the table; the two meetings summarized here focus on the experience of Session 4 and Ponderer's direction.

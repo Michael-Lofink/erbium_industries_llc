@@ -2,19 +2,19 @@
 type: session-prep
 audience: gm
 status: proposed
-updated: 2026-11-21
+updated: 2026-12-18
 ---
 # Session 4 Rewards and Loans
 
 [[Campaign/Sessions/Session 4|Session 4]] · [[Campaign/Player Handouts/Session 4/Printing and Cricut|Print and cut the cards]] · [[Campaign/Player Handouts/Session 4/Session 4 Card Text|Full card mechanics]]
 
-Ponderer's Telepath Dedication is his planned level-2 bonus award. The five reward feat mechanics below are approved homebrew, available to grant during play. The equipment remains proposed. Record recipients when an award happens.
+Ponderer's Empath Dedication is his planned level-2 bonus award. The five reward feat mechanics below are approved homebrew, available to grant during play. The equipment remains proposed. Record recipients when an award happens.
 
 ## Ponderer's dedication
 
-Give Jonah the four purple cards together: Dedication, Share Impression, DC and Award, and Communication. The dedication explicitly allows another dedication before taking two additional Telepath feats. His entry prerequisite is waived if needed, and receiving this bonus award bypasses an existing dedication restriction; restrictions from other archetypes still govern later selections. Further Telepath feats use normal class-feat choices unless separately awarded.
+Use the Session 6 [[Campaign/Player Handouts/Session 6/Ponderer Empath - Duplex.pdf|four Empath cards]] in place of the first sheet of the Session 4 pack. Keep his ordinary class feat open and record the new skill training. The other reward and equipment sheets are unchanged.
 
-Confirm his chosen attribute when leveling. Charisma +4 at level 2 gives telepath DC 18. The source rules remain [[Rules/Campaign/Archetypes/Telepath|Telepath]], with the personal award recorded in [[Campaign/Party/Jonah/Ponderer Telepath Advancement|Ponderer's advancement note]].
+[[Campaign/Party/Jonah/Ponderer Empath Advancement|Ponderer’s level-2 award]] · [[Campaign/Player Handouts/Session 6/Printing and Cricut|Empath printing and Cricut]]
 
 ## Small earned feats
 

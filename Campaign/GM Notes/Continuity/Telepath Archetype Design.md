@@ -11,11 +11,7 @@ Design for [[Rules/Campaign/Archetypes/Telepath|Telepath]], adapted from [Eyeswi
 
 ## Grant and advancement
 
-Ponderer receives Telepath Dedication at level 2 as a bonus feat. This award imposes no requirement to take two more Telepath feats before selecting another dedication. He retains his ordinary level-2 class feat and can spend it on a different dedication whose prerequisites he meets. An existing restriction from another archetype does not prevent receiving this bonus award, but its normal restrictions still apply to future chosen dedications.
-
-Only the dedication is awarded. This design does not add the full Free Archetype variant. Later Telepath feats cost normal class-feat selections unless the GM explicitly awards additional feats. None of the Telepath feats has the skill trait; Skill Paragon therefore supplies no extra Telepath selections.
-
-The general archetype keeps the standard dedication restriction. Ponderer's award has a written individual exception in [[Campaign/Party/Jonah/Ponderer Telepath Advancement|his advancement note]].
+The original bonus Telepath plan was superseded on 2026-12-18. See [[Campaign/Party/Jonah/Ponderer Empath Advancement|Ponderer’s level-2 award]]. The sample builds below illustrate the former bonus-feat variant. Telepath remains available under its normal rules to other eligible characters. Empath and Telepath are mutually exclusive even when a dedication lock is waived.
 
 ## Power architecture
 
@@ -91,7 +87,7 @@ These are menus for planning, not assigned choices. Each includes the free level
 | 18 | Ordinary class feat | Anticipate Danger | Hold Together |
 | 20 | Ordinary class feat | Concordant Awareness | Concordant Awareness |
 
-The network specialist can exchange Borrowed Senses for an ordinary class feat, or select Enduring Shelter at level 18 instead of Hold Together. Ponderer need not pursue the capstone to remain a meaningful telepath or to fulfill a future story role.
+The network specialist can exchange Borrowed Senses for an ordinary class feat, or select Enduring Shelter at level 18 instead of Hold Together.
 
 ## Source adaptation
 
@@ -115,7 +111,7 @@ The implementation is homebrew, not a renamed copy of the published archetype. S
 
 Keep [[Campaign/Party/Jonah/Ponder Unity|the existing feat]] unchanged. It remains a daily, free-action, touch-range ability using class DC, with audible repetition, incapacitation, its own temporary immunity, and its permanent-immunity consequence. Telepathy does not silently remove those traits or restrictions.
 
-The original feat does not specify the outcome threshold of its additional Will save to reveal a secret, or precisely when permanent immunity begins. Before that result first matters, use this proposed ruling: the second save uses the same class DC and incapacitation adjustment; a failure or critical failure reveals one secret currently held by the target; either way, making that second save causes permanent immunity to Ponder Unity. This is a proposed clarification for GM review, not an edit to the existing feat. The secret reflects the target's knowledge and beliefs.
+For the later binder ruling on Ponder Unity’s additional save and immunity, see [[Campaign/Party/Jonah/Ponderer Empath Advancement|Ponderer’s level-2 award]].
 
 Read Thoughts and Delve Memory have independent named immunities. Ponder Unity's immunity applies to Ponder Unity. A successful use of one does not cancel another effect's immunity or restore expended daily uses. Multiple abilities can offer separate attempts, each with its own action, frequency, and information limits.
 

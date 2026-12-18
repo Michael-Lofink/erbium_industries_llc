@@ -4,7 +4,7 @@ aliases:
 type: archetype
 status: playtest
 audience: player
-updated: 2026-11-09
+updated: 2026-12-18
 tags:
   - starfinder-2e
   - archetype
@@ -80,7 +80,7 @@ You become trained in Occultism. If you are already trained in Occultism, become
 
 You gain Share Impression.
 
-**Special** You cannot select another dedication feat until you have gained two other feats from the Telepath archetype.
+**Special** You cannot select another dedication feat until you have gained two other feats from the Telepath archetype. You can’t have both Telepath Dedication and Empath Dedication, even if you receive one as a bonus feat.
 ```
 
 ---

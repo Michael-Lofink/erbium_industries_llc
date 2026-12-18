@@ -66,7 +66,9 @@ These are standalone rendered copies. Edit the working source before producing a
 
 ## Rules/Archetypes
 
+- [[Table Materials/Exports/Rules/Archetypes/Empath.pdf|Empath]]
 - [[Table Materials/Exports/Rules/Archetypes/Nostalgic.pdf|Nostalgic]]
+- [[Table Materials/Exports/Rules/Archetypes/Telepath.pdf|Telepath]]
 - [[Table Materials/Exports/Rules/Archetypes/Void-Returned Archetype.pdf|Void-Returned Archetype]]
 
 ## Rules/Creatures

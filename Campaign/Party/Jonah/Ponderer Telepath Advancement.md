@@ -1,13 +1,16 @@
 ---
 type: advancement
 audience: gm
-status: planned
+status: superseded
 updated: 2026-11-09
 ---
 
 # Ponderer Telepath Advancement
 
-At level 2, Ponderer receives [[Rules/Campaign/Archetypes/Telepath#Telepath Dedication|Telepath Dedication]] as a bonus story feat. The award is planned; this note does not record a completed level-up or change the level-1 character sheets and printed cards.
+> [!note] Superseded for Session 6
+> Use [[Campaign/Party/Jonah/Ponderer Empath Advancement|Ponderer’s level-2 award]] and the [[Campaign/Player Handouts/Session 6/Ponderer Empath - Duplex.pdf|four Empath cards]]. This earlier Telepath plan is retained for reference.
+
+The original plan used [[Rules/Campaign/Archetypes/Telepath|Telepath Dedication]]. The following was the proposed award.
 
 ## Exact award
 

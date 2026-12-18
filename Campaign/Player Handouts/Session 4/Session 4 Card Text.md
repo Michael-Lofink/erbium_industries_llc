@@ -5,6 +5,9 @@ status: playtest
 ---
 # Session 4 Cards
 
+> [!important] Session 6 replacement
+> Use the [[Campaign/Player Handouts/Session 6/Ponderer Empath - Duplex.pdf|four Empath cards]] for Jonah. Skip the old Telepath sheet in this historical pack. The other rewards and loans are unchanged.
+
 Card size: **63 × 88 mm**. Ponderer's dedication is his planned level-2 award. Reward feats and equipment are available for the GM to award during play.
 
 ## Telepath Dedication

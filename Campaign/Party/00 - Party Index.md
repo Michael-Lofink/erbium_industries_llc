@@ -30,6 +30,8 @@ SORT file.name ASC
 
 ## Ponderer of Oceanus - Jonah
 
+- [[Campaign/Party/Jonah/Ponderer Empath Advancement|Ponderer’s level-2 award]] · [[Campaign/Player Handouts/Session 6/Ponderer Empath - Duplex.pdf|four Empath cards]]
+
 
 ```dataview
 LIST

@@ -39,7 +39,7 @@ SORT file.name ASC
 
 ### Archetypes
 
-[[Rules/Campaign/Archetypes/Telepath|Telepath]] develops communication, mind reading, protection, and prediction through level 20. Campaign homebrew, ready for playtesting.
+[[Rules/Campaign/Archetypes/Empath|Empath]] starts with imprecise emotion sense and develops emotional perception and protection. [[Rules/Campaign/Archetypes/Telepath|Telepath]] starts with limited telepathy and develops communication, mind reading, and prediction. Both are campaign playtests through level 20. A character can have only one of these dedications.
 
 ```dataview
 LIST

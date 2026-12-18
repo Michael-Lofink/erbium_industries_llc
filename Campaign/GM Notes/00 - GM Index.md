@@ -12,7 +12,8 @@ Private continuity, assessments, handoffs, and table discussions belong here. Ad
 ## Continuity
 
 - [[Campaign/GM Notes/Continuity/Annabelle the Disc and UNITY Brainstorm|Annabelle, the disc, and UNITY: provisional story direction]]
-- [[Campaign/GM Notes/Continuity/Telepath Archetype Design|Telepath: progression, balance, and Ponderer's bonus dedication]]
+- [[Campaign/GM Notes/Continuity/Empath Archetype Design|Empath design and balance]] · [[Campaign/Party/Jonah/Ponderer Empath Advancement|Ponderer’s level-2 award]]
+- [[Campaign/GM Notes/Continuity/Telepath Archetype Design|Telepath design and balance]]
 - [[Campaign/GM Notes/Continuity/Void Calling Revision and UNITY Keys|Void Calling: rapid progression, dormant carriers, and UNITY dedication text]]
 
 ```dataview
