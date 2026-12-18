@@ -198,9 +198,17 @@ flexGrow=3
 
 ## PPPPP’s transformations
 
-**Forced Adaptation** · *Read the passage for the crew member PPPPP copies. When he switches, describe the previous change receding first.*
+`````col
+````col-md
+flexGrow=1
+===
+**Forced Adaptation** · 2 actions · 30 ft · 1d4 bleed once
 
-**Ponderer — Parallel Processing**
+*Read the passage for the crew member PPPPP copies. When he switches, describe the previous change receding first.*
+
+```tabs
+--- Ponderer
+**Parallel Processing**
 
 > PPPPP keeps looking over at you, Ponderer. He hooks two fingers inside his collar and pulls it away from his neck. Something the size of a fist slips up under his jaw, forcing his mouth open with a crack.
 >
@@ -214,38 +222,63 @@ flexGrow=3
 
 > A third hand reaches up through his collar and cups his chin. It takes two tries to push his jaw back into place. The whole time, both hands on the rifle hold it steady.
 
-**8-Ball — Predictive Sight**
+*Quickened · Reload, Step or Seek. Use one immediately.*
+
+--- 8-Ball
+**Predictive Sight**
 
 > 8-Ball, PPPPP shuts one eye tight. When he opens it again, there are three pupils in it, each narrowing to a pinhole the way your aperture does. One stays fixed on you while the other two follow the barrel of your pistol.
 
-**Tarn — Heightened Sensitivity**
+*Designate a target · Next ranged Strike this turn ignores lesser cover and adds 1d6 precision damage on a hit.*
+
+--- Tarn
+**Heightened Sensitivity**
 
 > Tarn, you can see the roots of a dozen thick whiskers pushing up under the skin of his forearms. The first few break through, still wet. At the scrape of a boot on gravel, they all turn in the same direction.
 
-**Mordrun — Forced Adaptation**
+*Imprecise motion sense 30 ft · Use a reaction to Step when a creature he senses ends a move adjacent to him.*
 
+--- Mordrun
 > PPPPP looks you over, Mordrun. His shoulders broaden a little, and he settles into a wider stance. He reaches behind his neck and scratches at something beneath his collar. When he pulls his hand away, there's blood under his fingernails.
 
 *When PPPPP uses his reaction to absorb a critical hit*
 
 > The blow lands squarely. You hear a series of sharp cracks beneath his coat, and PPPPP doubles over, clutching his shoulder. As he straightens up, a few small fragments tumble out of his sleeve and scatter across the stone.
 
-**Familiar Face** · *Interrupt the Strike before the roll. Pick one face the attacker cares about that PPPPP has seen. He can guess from who they've been protecting. Read the matching passage, then call for the DC 18 Will save.*
+*Reaction · Once per day, take normal damage from a critical hit. Other critical effects still apply.*
+```
+````
 
-**Tarn**
-> His nose darkens and pushes forward. A line of whiskers springs out on either side, catching against the inside of his collar. He lifts his chin to free them, and you're looking straight into Tarn's eyes.
+````col-md
+flexGrow=1
+===
+**Familiar Face** · Reaction · Once per hour
 
-**8-Ball**
-> The skin around his eyes draws back until you can see the full circles of 8-Ball's optics. The apertures narrow as they focus on you. Then he blinks, and a pair of wet eyelids slides over them.
+*Interrupt the Strike before the roll. Pick one face the attacker cares about that PPPPP has seen. He can guess from who they've been protecting. Read the matching passage, then call for the DC 18 Will save.*
 
-**Mordrun**
-> His jaw broadens as a thick beard grows in over his stubble. You recognize Mordrun a moment before the last of the curls come in. A few have grown right through the seam of his collar and pull tight as he turns his head.
-
-**Ponderer**
+```tabs
+--- Ponderer
 > His features run together, the bridge of his nose sinking into a smooth, round surface. A single dark pupil rolls up from somewhere deep inside it and settles on you. There's a little of Ponderer's purple gel leaking out around the collar of his coat.
 
-**Nera**
+--- 8-Ball
+> The skin around his eyes draws back until you can see the full circles of 8-Ball's optics. The apertures narrow as they focus on you. Then he blinks, and a pair of wet eyelids slides over them.
+
+--- Tarn
+> His nose darkens and pushes forward. A line of whiskers springs out on either side, catching against the inside of his collar. He lifts his chin to free them, and you're looking straight into Tarn's eyes.
+
+--- Mordrun
+> His jaw broadens as a thick beard grows in over his stubble. You recognize Mordrun a moment before the last of the curls come in. A few have grown right through the seam of his collar and pull tight as he turns his head.
+
+--- Nera
 > For a moment you can still see the family resemblance. Then his cheeks fill out a little and dark hair spills down over his ears. It's Nera's face, with her hair loose around it. She was wearing it up the last time you saw her.
+```
+
+**Critical success** +1 to the Strike<br>
+**Success** Strike as rolled<br>
+**Failure** −2 to the Strike<br>
+**Critical failure** Lose the action
+````
+`````
 
 # Stat Blocks
 
