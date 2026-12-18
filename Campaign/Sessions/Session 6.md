@@ -23,7 +23,7 @@ stamp-sync-status: off-stamp
 > ```
 
 # A Time for Cheer This Time of Year
-`_Snowflakes_; Mavis Rivers, The River Sisters`
+_Snowflakes_; Mavis Rivers, The River Sisters
 > Alright team, let's begin the debrief.
 > 
 > ’Twas the offset before you set out to explore,  
@@ -87,23 +87,54 @@ The quantum cave will be on the dark side of the moon (the side they are current
 
 # Travel Montage
 *Little Drummer Boy*; Lindsey Stirling
-By foot in snow storm / "Geyser Weather"
 
->Narration traveling from Fresh-Breath to The Entrance of the Quantum Cave on the darkside of the moon describe the snowfall and such. Ask for nitrous-oxide atmosphere save (now DC 18 because the snowfall is concentrating it in the thin atmosphere better.)
+*At the airlock, check who's breathing outside air. Give Ponderer a moment on the steps.*
+
+> The outer door slides open and a little drift of snow falls in across your feet. Outside, the lights along the steps shine blue through a good two inches of fresh powder.
+>
+> Ponderer, somebody's made a little snowman on the railing. It's got one big metal washer for an eye and one hand raised in a wave. On either side of it, pressed into the snow, there's a little mitten print.
+
+*Bring up the music as they leave.*
+
+> For a while you can still pick out the two guns on the roof of Fresh-Breath against the stars. As the snow picks up, the lights along the stairs blur together. By the time you reach the flats, all you can see of the settlement is an occasional glimmer of blue between the rocks.
+>
+> Out here the wind's at your backs. Snow blows past your ankles in long, low streams, pouring over the edges of the rocks and filling in the hollows between them. Off to your right, a thin crescent of it starts to tremble.
+>
+> There's a pop over the comms. For just a second the whole patch of snow lifts a few inches off the ground, high enough to see blue sparks skipping along a crack underneath. Then a jet of gas punches through it and throws snow and grit thirty feet in the air.
+>
+> From the top of the next rise you can see clear across the valley. Half a dozen plumes are still going up, and the wind's carrying the snow from all of them straight across your path.
+
+*Pause for their route. Down in the valley, mention the familiar sweetness in the air to anyone who can taste it. Call for a **DC 18 Fortitude save** from anyone exposed to the [[Rules/Campaign/Environment/Nitrous-Oxide Atmosphere|nitrous]] during the storm.*
+
+> Halfway across, the snow's coming down so thick that the person at the back can barely see who's leading. It packs into the folds of your gear and slides off your shoulders in little slabs whenever you turn your head. Every time a geyser goes off upwind, you get a few seconds of grit drumming against your armor.
 
 
 # The Quantum Cave Entrance
 *The Uncertainty Principle*; Andrew Prahlow
 
+**At the mouth**
+
+> As you come up out of the valley, the wind drops off enough that you can hear the snow squeak underfoot. The last few yards are a steep climb up a bank of windblown snow. Over the top, a few loose flakes spin away from you into a great opening at the foot of the ridge.
+>
+> 8-Ball, there's a split in the rock just above the opening, with a long sliver of stone hanging down at an angle. You remember that sliver of rock from the cave you saw on the bright side of the moon. From here you can see stars through the split.
+>
+> Well inside, off to the right, a glint of metal shows through the blowing snow. It's the handrail on a little set of boarding stairs. From here you can see all the way up to the top step, and clear across the empty cavern beyond it.
+
+*Ask who's keeping an eye on the entrance as they go in. The [[Table Materials/OBS/Session 4/Quantum Cave - Entrance - Painted.png|player view]] looks back toward the mouth from the far end.*
+
 ````col
 ```col-md
 flexGrow=1
 ===
->Mouth of the cave description
+**Inside**
 
->Interior Entrance description
+> A few paces in, the snow thins to a dusting. Some of it has settled in four deep impressions in the floor, two on either side of you. A ship stood here long enough for the pads of its landing gear to sink into the rock.
+>
+> At the far end, a crooked white stripe runs across the floor. You can follow it up either wall and all the way across the ceiling. Just past it, a narrow passage slopes down and hooks out of sight.
 
-Missing ship? imprint of where it was in the ground but no indication of it moving
+*If they examine the landing gear marks*
+
+> A thin lip of packed grit sticks up around the edge of each impression. In places it's barely as thick as a fingernail, and it's intact all the way around. Even the loose dust under the boarding stairs still holds the tread of an old boot print.
 ```
 
 ```col-md
@@ -116,16 +147,37 @@ flexGrow=4
 
 # Nest Junction
 *The Uncertainty Principle*; Andrew Prahlow
+
+**From the passage**
+
+> Just around the second bend, you hear a pebble skip across the stone floor. A few seconds later, a handful of gravel comes skittering after it.
+>
+> Ahead, the passage opens into a chamber about forty feet across. A thick column of rock splits the way forward. Off to your right, a few more pebbles tumble down the side of a low mound. Near the top, a strip of shed skin catches the light as the gravel shifts beneath it.
+>
+> Tarn, that's an electrovore mound. You remember what came up out of the gravel when you switched on the emergency beacon at the wreck. From this far back in the passage, you can see one mound clearly, but the column blocks your view of most of the floor beyond it.
+
+*Pause here. Who goes first, and what have they got running?*
+
+**If they stop to watch within 60 feet**
+
+> Two thin blue spines poke up through the gravel. They turn together toward the passage, dislodging another pebble. This time, as it rolls away, you catch a glimpse of scales in the hollow it leaves behind.
+
+*If someone moves a powered device to one side, the spines follow it. Let the players try a decoy.*
+
+**GM only — if someone searches for a way up or examines the upper wall above the mound.** A broken staircase runs up the right wall toward the gallery. Its lowest surviving step is fifteen feet above the floor.
+
+**Approach.** Barging in starts combat. For a quiet approach, [[Rules/SF2e/Creatures/Electrovore|electricsense]] is **imprecise out to 60 feet**. It picks up nerve impulses too. Ask how they plan to mask their approach or draw attention elsewhere. If their plan gets them past the pack's senses, give them the surprise round.
+
 ````col
 ```col-md
 flexGrow=2
 ===
 `*Robot Getaway*; Sophus Alf, Troels Rohde Jorgensen`
-Pack of 2 electrovores resting + 1 special electrovore?
+Two resting weak electrovores and one Siphoning Electrovore.
 
-The players level up to level 2 once the special electrovore is defeated
+The players reach level 2 once the Siphoning Electrovore is defeated.
 
-Once electrovores are defeated or almost defeated(?), PPPPP enters distraught saying something about how the party ruined everything. He is introduced to the scene by shooting through the head of `Chief` assuming Chief is still with the party and the fight begins. PPPPP is stupified 2 from atmosphere missing his ventilation mask
+Once electrovores are defeated, PPPPP enters distraught saying something about how the party ruined everything. He is introduced to the scene by shooting through the head of `Chief` assuming Chief is still with the party and the fight begins. PPPPP is stupified 2 from atmosphere missing his ventilation mask
 -v
 `*What Child Is This?*; Simply Three`
 
@@ -146,7 +198,176 @@ flexGrow=3
 
 # Stat Blocks
 
-Electrovore, Special Electrovore, PPPPP
+`````col
+````col-md
+flexGrow=1
+===
+```sf2e-stats
+# Electrovore
+## Creature 1
+---
+==Weak== ==Small== ==Beast==
+**Perception** +5, darkvision, electricsense (imprecise) 60 feet
+
+**Skills** Acrobatics +6, Athletics +4, Stealth +6, Survival +3
+
+**Str** +2 **Dex** +4 **Con** +1 **Int** –3 **Wis** +1 **Cha** –1
+
+**Electricsense** Detects electricity, including nerve impulses.
+
+---
+**AC** 15; **Fort** +5 **Ref** +8 **Will** +3
+
+**HP** 20 each; **Immunities** electricity
+
+---
+**Speed** 20 feet, fly 20 feet
+
+**Melee** `[one-action]` tail +6 [+2/–2] (agile), **Damage** 2d4 piercing plus Siphon
+
+**Ranged** `[one-action]` zap +8 [+3/–2] (range 30 feet), **Damage** 1d12–1 electricity
+
+**Siphon** On a critical tail hit against a living creature with the tech trait or wearing or wielding tech gear, regain 5 HP, then 1 HP per minute for 10 minutes. The ongoing healing doesn't stack.
+
+**Electrical Discharge** `[two-actions]` (electricity) Each creature in a 10-foot emanation attempts a DC 13 Reflex save against 2d6 electricity damage. Roll 1d4 rounds to recharge.
+
+**Critical Success** Unaffected.
+
+**Success** Half damage. All tech items carried become glitching 1, as does the creature if it has the tech trait.
+
+**Failure** Full damage and glitching 2 as above.
+
+**Critical Failure** Double damage and glitching 3 as above.
+```
+````
+
+````col-md
+flexGrow=1
+===
+```sf2e-stats
+# Siphoning Electrovore
+## Creature 2
+---
+==Uncommon== ==Small== ==Beast==
+**Perception** +7, darkvision, electricsense (imprecise) 60 feet
+
+**Skills** Acrobatics +8, Athletics +6, Stealth +8, Survival +5
+
+**Str** +2 **Dex** +4 **Con** +1 **Int** –3 **Wis** +1 **Cha** –1
+
+**Electricsense** Detects electricity, including nerve impulses.
+
+---
+**AC** 17; **Fort** +7 **Ref** +10 **Will** +5
+
+**HP** 30; **Immunities** electricity
+
+---
+**Speed** 20 feet, fly 20 feet
+
+**Melee** `[one-action]` tail +8 [+4/+0] (agile), **Damage** 2d4+2 piercing plus Siphon
+
+**Ranged** `[one-action]` zap +10 [+5/+0] (range 30 feet), **Damage** 1d12+1 electricity
+
+**Siphon** On a critical tail hit against a living creature with the tech trait or wearing or wielding tech gear, regain 5 HP, then 1 HP per minute for 10 minutes. The ongoing healing doesn't stack.
+
+**Overcharge** `[one-action]` (electricity) A blue arc connects the spines on its head to one powered tech item within 15 feet. The creature carrying the item attempts a DC 16 Reflex save. An unattended item automatically fails. Roll 1d4 rounds to recharge after each attempt.
+
+**Success or Critical Success** The arc breaks. The item keeps its charge.
+
+**Failure** The item becomes glitching 1. The electrovore gains a +2 status bonus to all attack rolls and saving throws. Both effects last until the start of its next turn.
+
+**Critical Failure** As failure, with glitching 2.
+
+**While charged** Tail +10 [+6/+2], zap +12 [+7/+2]. Fort +9, Ref +12, Will +7.
+```
+````
+
+````col-md
+flexGrow=1
+===
+```sf2e-stats
+# PPPPP
+## Creature 3
+---
+==Unique== ==Medium== ==Astrazoan== ==Aberration==
+**LE** Male astrazoan smuggler 3, electrovore hunter
+
+**Perception** +9, low-light vision
+
+**Languages** Common
+
+**Skills** Acrobatics +9, Deception +10, Intimidation +8, Piloting +9, Stealth +10, Survival +9, Thievery +10
+
+**Str** +2 **Dex** +4 **Con** +1 **Int** +1 **Wis** +2 **Cha** +3
+
+---
+**AC** 18; **Fort** +7 **Ref** +12 **Will** +9
+
+**HP** 45
+
+**Stupefied 2** Without his mask, use Perception +7 (DC 17), Will +7, Survival +7, Deception +8, Intimidation +6. Apply –2 to other Int, Wis and Cha rolls and DCs. DC 7 flat check to Cast a Spell. One uninterrupted minute of clean air clears it.
+
+---
+**Speed** 25 feet
+
+**Ranged** `[one-action]` hunting rifle +12 [+7/+2] (range increment 100 feet, reload 1), **Damage** 1d10+4 piercing
+
+**Melee** `[one-action]` skinning knife +10 [+6/+2] (agile), **Damage** 1d6+4 slashing
+
+**Change Shape** `[one-action]` (astrazoan, concentrate, polymorph) Assume a Small, Medium or Large form of a familiar ancestry or return to his natural body. The disguise lasts until he changes again or dies.
+
+**Borrowed Flesh** `[two-actions]` (astrazoan, concentrate) PPPPP tears open a fold of skin and reshapes the tissue beneath it. He takes 1d4 persistent bleed damage and chooses one creature within 30 feet to which he has line of effect. 
+Choose one of that creature's feats or abilities bearing its ancestry trait. PPPPP gains a copy for 10 minutes or until he uses Borrowed Flesh again, whichever comes first. He uses his own statistics and pays the usual costs. The creature keeps its ability.
+```
+````
+
+````col-md
+flexGrow=1
+===
+```sf2e-stats
+# Chief
+## Creature 1
+---
+==Unique== ==Medium== ==Humanoid==
+**F.E.D. pilot** 7000 142
+
+**Perception** +6
+
+**Languages** Common
+
+**Skills** Acrobatics +6, Computers +6, Crafting +6, Piloting +10, Starship Lore +8, Survival +5
+
+**Str** +1 **Dex** +3 **Con** +1 **Int** +2 **Wis** +2 **Cha** +0
+
+---
+**AC** 16; **Fort** +6 **Ref** +9 **Will** +6
+
+**HP** 12 current, 20 maximum
+
+---
+**Speed** 25 feet
+
+**Ranged** `[one-action]` service pistol +7 [+2/–3] (range increment 40 feet, magazine 6, reload 1), **Damage** 1d6+2 piercing
+
+**Melee** `[one-action]` fist +6 [+2/–2] (agile, nonlethal), **Damage** 1d4+1 bludgeoning
+
+**Covering Fire** `[one-action]` (flourish) Chief spends one round from his pistol and chooses a visible enemy within 40 feet. The next ally to move before the start of Chief's next turn gains a +1 circumstance bonus to AC against that enemy's reactions during the move.
+```
+
+**At the junction**
+
+Roll initiative for Chief alongside the crew. He starts with his pistol and 12 HP. He can cover the crew from the passage. Track his position and remaining HP for PPPPP's arrival.
+````
+`````
+
+**Pack.** Two [[Rules/SF2e/Creatures/Electrovore#Weak Electrovore|weak electrovores]] (40 XP each) and one level-2 Siphoning Electrovore (60 XP) total **140 XP** before hazards. With Chief fighting alongside the four PCs, use five level-1 combatants to estimate difficulty. The severe budget is **150 XP**. Chief starts injured, so check his HP before bringing PPPPP into an ongoing fight.
+
+**Recharge.** Track each creature separately. The Siphoning Electrovore uses Overcharge in place of Electrical Discharge. For a [[Rules/SF2e/Conditions/Glitching|glitching]] item, roll a DC 6 flat check at glitching 1 or DC 7 at glitching 2 each time it's used.
+
+**PPPPP.** If he fires on Chief on arrival, his rifle needs reloading. For separate fights, bring him in after the last electrovore drops or flees and the crew reaches level 2. At the end of each turn he bleeds, roll the damage, then a DC 15 flat check to stop it. Stopping the bleeding leaves the copied ability intact.
+
+**Possible copy.** If Ponderer has *Feelings Brain* on his current sheet, PPPPP can copy that Fonqugon feat. He gains +1 circumstance to saves against emotion effects and treats a success as a critical success on those saves. With [[Rules/SF2e/Conditions/Stupefied|stupefied 2]], his Will against emotion becomes +8.
 
 
 

@@ -20,6 +20,8 @@ audience: gm
 
 ## Choose a production bundle
 
+[[Table Materials/Quantum Cave/Pawns/Session 6/Session 6 Pawn Setup|Session 6 pawns — PPPPP and Chief]] · [[Table Materials/Quantum Cave/Pawns/Session 6/PPPPP-and-Chief.png|Print Then Cut sheet]]
+
 [[Table Materials/Quantum Cave/Pawns/Expanded Kit/Cricut Upload Reference|Cricut upload reference for pawns and vents]] — file links, dimensions, and cutting steps.
 
 | Bundle | Contents and purpose |
