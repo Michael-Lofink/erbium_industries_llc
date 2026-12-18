@@ -196,6 +196,57 @@ flexGrow=3
 
 
 
+## PPPPP’s transformations
+
+**Forced Adaptation** · *Read the passage for the crew member PPPPP copies. When he switches, describe the previous change receding first.*
+
+**Ponderer — Parallel Processing**
+
+> PPPPP keeps looking over at you, Ponderer. He hooks two fingers inside his collar and pulls it away from his neck. Something the size of a fist slips up under his jaw, forcing his mouth open with a crack.
+>
+> The skin stretches thin enough for you to see the threads of tissue branching out through the gel inside. You recognize one of your smaller brains. As a second one takes shape just below his ear, the first slides down into his shoulder.
+
+*If the rifle needs a round, use the immediate action to reload.*
+
+> He braces the rifle against his hip and takes his jaw in both hands. While he's working it back into place, a third hand slips out of his coat, fishes a round out of his belt and loads the rifle.
+
+*If he Steps or Seeks instead*
+
+> A third hand reaches up through his collar and cups his chin. It takes two tries to push his jaw back into place. The whole time, both hands on the rifle hold it steady.
+
+**8-Ball — Predictive Sight**
+
+> 8-Ball, PPPPP shuts one eye tight. When he opens it again, there are three pupils in it, each narrowing to a pinhole the way your aperture does. One stays fixed on you while the other two follow the barrel of your pistol.
+
+**Tarn — Heightened Sensitivity**
+
+> Tarn, you can see the roots of a dozen thick whiskers pushing up under the skin of his forearms. The first few break through, still wet. At the scrape of a boot on gravel, they all turn in the same direction.
+
+**Mordrun — Forced Adaptation**
+
+> PPPPP looks you over, Mordrun. His shoulders broaden a little, and he settles into a wider stance. He reaches behind his neck and scratches at something beneath his collar. When he pulls his hand away, there's blood under his fingernails.
+
+*When PPPPP uses his reaction to absorb a critical hit*
+
+> The blow lands squarely. You hear a series of sharp cracks beneath his coat, and PPPPP doubles over, clutching his shoulder. As he straightens up, a few small fragments tumble out of his sleeve and scatter across the stone.
+
+**Familiar Face** · *Interrupt the Strike before the roll. Pick one face the attacker cares about that PPPPP has seen. He can guess from who they've been protecting. Read the matching passage, then call for the DC 18 Will save.*
+
+**Tarn**
+> His nose darkens and pushes forward. A line of whiskers springs out on either side, catching against the inside of his collar. He lifts his chin to free them, and you're looking straight into Tarn's eyes.
+
+**8-Ball**
+> The skin around his eyes draws back until you can see the full circles of 8-Ball's optics. The apertures narrow as they focus on you. Then he blinks, and a pair of wet eyelids slides over them.
+
+**Mordrun**
+> His jaw broadens as a thick beard grows in over his stubble. You recognize Mordrun a moment before the last of the curls come in. A few have grown right through the seam of his collar and pull tight as he turns his head.
+
+**Ponderer**
+> His features run together, the bridge of his nose sinking into a smooth, round surface. A single dark pupil rolls up from somewhere deep inside it and settles on you. There's a little of Ponderer's purple gel leaking out around the collar of his coat.
+
+**Nera**
+> For a moment you can still see the family resemblance. Then his cheeks fill out a little and dark hair spills down over his ears. It's Nera's face, with her hair loose around it. She was wearing it up the last time you saw her.
+
 # Stat Blocks
 
 `````col
@@ -317,8 +368,33 @@ flexGrow=1
 
 **Change Shape** `[one-action]` (astrazoan, concentrate, polymorph) Assume a Small, Medium or Large form of a familiar ancestry or return to his natural body. The disguise lasts until he changes again or dies.
 
-**Borrowed Flesh** `[two-actions]` (astrazoan, concentrate) PPPPP tears open a fold of skin and reshapes the tissue beneath it. He takes 1d4 persistent bleed damage and chooses one creature within 30 feet to which he has line of effect. 
-Choose one of that creature's feats or abilities bearing its ancestry trait. PPPPP gains a copy for 10 minutes or until he uses Borrowed Flesh again, whichever comes first. He uses his own statistics and pays the usual costs. The creature keeps its ability.
+**Forced Adaptation** `[two-actions]` (astrazoan, concentrate) Choose one crew member below within 30 feet and line of effect. PPPPP takes 1d4 bleed damage once, immediately upon using this ability. He gains the chosen adaptation for 10 minutes or until he uses Forced Adaptation again. Familiar Face leaves the adaptation in place.
+
+**Ponderer — Parallel Processing** PPPPP immediately Reloads, Steps or Seeks. He's quickened and can spend the extra action only on those three actions. His third hand can reload his rifle while his other hands are occupied.
+
+**8-Ball — Predictive Sight** PPPPP immediately designates one visible creature. His next ranged Strike against it before the end of his turn ignores lesser cover and deals an extra 1d6 precision damage on a hit. On later turns he can designate a target again for `[one-action]`.
+
+**Tarn — Heightened Sensitivity** PPPPP gains imprecise motion sense out to 30 feet. **Sidestep** `[reaction]` When a creature he senses ends a move adjacent to him, PPPPP Steps.
+
+**Mordrun — Raise Crystalline Strands** `[reaction]` **Frequency** once per day, even if PPPPP copies Mordrun again.
+
+**Trigger** An enemy scores a critical hit against PPPPP with a Strike.
+
+**Effect** Crystalline strands beneath his coat stiffen and shatter. The Strike deals the damage of a normal hit. All other critical hit effects still apply.
+
+**Familiar Face** `[reaction]` (astrazoan, emotion, mental, visual) **Frequency** once per hour.
+
+**Trigger** A creature PPPPP can see targets him with a Strike and can see his face.
+
+**Effect** Before the attack roll, PPPPP briefly takes the face of someone the attacker cares about whose appearance he knows. The attacker attempts a DC 18 Will save.
+
+**Critical Success** +1 circumstance bonus to the triggering Strike.
+
+**Success** Resolve the Strike normally.
+
+**Failure** –2 circumstance penalty to the triggering Strike.
+
+**Critical Failure** The attacker loses the triggering action.
 ```
 ````
 
@@ -365,9 +441,7 @@ Roll initiative for Chief alongside the crew. He starts with his pistol and 12 H
 
 **Recharge.** Track each creature separately. The Siphoning Electrovore uses Overcharge in place of Electrical Discharge. For a [[Rules/SF2e/Conditions/Glitching|glitching]] item, roll a DC 6 flat check at glitching 1 or DC 7 at glitching 2 each time it's used.
 
-**PPPPP.** If he fires on Chief on arrival, his rifle needs reloading. For separate fights, bring him in after the last electrovore drops or flees and the crew reaches level 2. At the end of each turn he bleeds, roll the damage, then a DC 15 flat check to stop it. Stopping the bleeding leaves the copied ability intact.
-
-**Possible copy.** If Ponderer has *Feelings Brain* on his current sheet, PPPPP can copy that Fonqugon feat. He gains +1 circumstance to saves against emotion effects and treats a success as a critical success on those saves. With [[Rules/SF2e/Conditions/Stupefied|stupefied 2]], his Will against emotion becomes +8.
+**PPPPP.** If he fires on Chief on arrival, his rifle needs reloading. For separate fights, bring him in after the last electrovore drops or flees and the crew reaches level 2. Sidestep, Raise Crystalline Strands and Familiar Face all draw on his one reaction. If he uses Familiar Face before the roll, he can't use the strands against the same Strike.
 
 
 
