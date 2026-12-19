@@ -1,0 +1,15 @@
+Tarn • Level 2
+Healing Mines and Marathon Streamer
+
+Print Tarn Level 2 - Duplex.pdf on one US Letter sheet, portrait, at 100% or Actual Size. Flip on the long edge. Cut at the marks on the front for two 63 × 88 mm cards. Tarn Level 2.pdf has just the fronts.
+
+Cricut
+Use the Cricut duplex PDF with the existing Ponderer Session 4 four-card Design Space layout. Print at the same settings as above. Place the marked front face up on the mat, with the cards at the top. Skip printing in Design Space and cut with the saved layout. The bottom two slots will cut blank cards. Test alignment on plain paper first.
+
+For a new Print Then Cut project, upload the transparent PNG as a flat graphic. Set the entire pair to 132 × 88 mm and check for two outer cuts. Print through Design Space. The prealigned backs in the Cricut PDF depend on the saved four-card layout.
+
+Editing
+Import Tarn Level 2.json into RPG Cards at https://mephitrpg.github.io/rpg-cards/. Card Settings.json contains the page and card dimensions. The two entries come directly from Tarn_lvl2_update.json.
+
+The Lovers and Video Conference icons were reused from TarnLvl1Cards.pdf. Original icons from Game-icons.net under CC BY 3.0.
+https://game-icons.net/ • https://creativecommons.org/licenses/by/3.0/

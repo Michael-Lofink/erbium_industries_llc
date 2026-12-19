@@ -1,0 +1,51 @@
+[
+  {
+    "count": 1,
+    "title": "Healing Mines",
+    "contents": [
+      "p2e_start_trait_section",
+      "p2e_trait | common | <span style=\"background-color:#2E4969; color:#FFFFFF; display:inline-block; margin:0 -5px; padding:0 3px; border:1px solid #A3E1E6; box-shadow:0 0 0 2px #A3E1E6;\">Mechanic</span>",
+      "",
+      "p2e_end_trait_section",
+      "property | Prerequisites | Mine Exocortex",
+      "",
+      "text | You've designed a mine that explodes with healing medicine. You gain the following new mod.",
+      "text | <b> Healing Mines (mine exocortex): </b> Your mine uses tiny four-sided syringes full of concentrated medicine. Instead of dealing damage, your healing mine causes creatures to regain a number of Hit Points equal to the mine's number of damage dice. Unlike your usual mines, creatures in the area don't attempt a saving throw. At 8th level, add your Intelligence modifier to the number of Hit Points regained. ",
+      "text | <b> Special </b> If you have the <u> High-Tech Medic </u> feat, you can apply any of the mods granted by that feat to your healing mines. "
+    ],
+    "tags": [],
+    "icon_back_container": "rounded-square",
+    "color_front": "Violet",
+    "title_color": "",
+    "icon_front_color": "",
+    "color_back": "Violet",
+    "icon_back": "lovers",
+    "title_size": "",
+    "card_type": "Feat 2",
+    "card_font_size": "10"
+  },
+  {
+    "count": 1,
+    "title": "Marathon Streamer",
+    "contents": [
+      "p2e_start_trait_section",
+      "p2e_trait | common | <span style=\"background-color:#2E4969; color:#FFFFFF; display:inline-block; margin:0 -5px; padding:0 3px; border:1px solid #A3E1E6; box-shadow:0 0 0 2px #A3E1E6;\">General</span>",
+      "p2e_trait | common | <span style=\"background-color:#2E4969; color:#FFFFFF; display:inline-block; margin:0 -5px; padding:0 3px; border:1px solid #A3E1E6; box-shadow:0 0 0 2px #A3E1E6;\">Skill</span>",
+      "",
+      "p2e_end_trait_section",
+      "property | Prerequisites | trained in Performance",
+      "",
+      "text | Whether you're frequently plugging sponsors, talking to chat, or showing off merch, you're always performing for the cameras. You can Earn Income after Livestreaming for 24 hours in exploration mode. These hours don't need to be consecutive, but each show must be at least 1 hour long to count toward the total number of hours required to roll to determine your earnings. If you're an expert in Performance, you only need 12 hours to receive earnings. If you're a master in Performance, you only need 8 hours. If you're legendary in Performance, you only need 1 hour. You can receive earnings only once per day. "
+    ],
+    "tags": [],
+    "icon_back_container": "rounded-square",
+    "color_front": "Turquoise",
+    "title_color": "",
+    "icon_front_color": "",
+    "color_back": "Turquoise",
+    "icon_back": "video-conference",
+    "title_size": "",
+    "card_type": "Feat 2",
+    "card_font_size": "11"
+  }
+]
